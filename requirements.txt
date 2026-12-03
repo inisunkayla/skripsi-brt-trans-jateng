@@ -1,0 +1,20 @@
+# Dashboard Streamlit
+streamlit
+folium
+plotly
+
+# Geospatial analysis
+geopandas
+pyogrio
+shapely
+
+# Data analysis and optimization
+numpy
+pandas
+scipy
+pulp
+matplotlib
+
+# Notebook environment
+jupyterlab
+ipykernel
