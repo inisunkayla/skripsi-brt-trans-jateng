@@ -1,0 +1,4 @@
+scenario,selected_existing_stops,selected_candidate_stops,selected_candidate_stops_with_od,od_pair_rows,covered_demand_points,covered_population_weight,total_population_weight,coverage_pct,uncovered_population_weight,mean_nearest_network_distance_served_m
+Existing,65,0,0,10297,8802,61861,361630,17.10615822802312,299769,267.49696307657354
+A1,6,59,58,12107,10336,73058,361630,20.202416834886485,288572,265.43163012770896
+A2,4,61,61,14016,12364,79316,361630,21.93291485772751,282314,263.1748585409253

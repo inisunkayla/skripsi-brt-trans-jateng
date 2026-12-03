@@ -1,0 +1,16 @@
+﻿scenario,facility_type,total_facilities,facilities_served,facilities_unserved,coverage_pct
+A1,Belum diklasifikasi,2,0,2,0.0
+A1,Kesehatan,36,6,30,16.666666666666664
+A1,Pasar,8,4,4,50.0
+A1,Pendidikan,122,19,103,15.573770491803279
+A1,Perkantoran,11,3,8,27.27272727272727
+A2,Belum diklasifikasi,2,0,2,0.0
+A2,Kesehatan,36,5,31,13.88888888888889
+A2,Pasar,8,4,4,50.0
+A2,Pendidikan,122,16,106,13.114754098360656
+A2,Perkantoran,11,4,7,36.36363636363637
+Existing,Belum diklasifikasi,2,0,2,0.0
+Existing,Kesehatan,36,7,29,19.444444444444446
+Existing,Pasar,8,4,4,50.0
+Existing,Pendidikan,122,17,105,13.934426229508196
+Existing,Perkantoran,11,2,9,18.181818181818183

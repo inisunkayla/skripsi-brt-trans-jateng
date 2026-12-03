@@ -1,0 +1,538 @@
+﻿facility_uid,full_id,facility_name,facility_type,jenis,amenity,kabupaten_kota,kecamatan,kelurahan,nearest_stop_id,nearest_network_distance_m,scenario,served_400m,nearest_stop_label,nearest_stop_type,nearest_stop_kelurahan,nearest_stop_kecamatan,nearest_stop_kabupaten_kota,facility_snap_distance_m,facility_snap_valid
+n9784408217,n9784408217,SD Muhammadiyah 04,Pendidikan,SEKOLAH,school,Surakarta,Jebres,Jebres,,,Existing,False,,,,,,27.279071731340377,True
+w1515257755,w1515257755,SD Negeri Gulon,Pendidikan,,school,Surakarta,Jebres,Jebres,,,Existing,False,,,,,,26.814650727351257,True
+n5922062386,n5922062386,SD Negeri Petoran,Pendidikan,SEKOLAH,school,Surakarta,Jebres,Jebres,,,Existing,False,,,,,,9.274795230184129,True
+n9821467979,n9821467979,SMP - SMA Warga Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Jebres,Tegalharjo,,,Existing,False,,,,,,20.826816148524614,True
+w345950975,w345950975,SMK Kasatriyan Kraton Surakarta,Pendidikan,,school,Surakarta,Pasar Kliwon,Baluwarti,,,Existing,False,,,,,,18.703487565970892,True
+w580013822,w580013822,SMKN 8 Surakarta,Pendidikan,,school,Surakarta,Jebres,Kepatihan Wetan,H057,346.67464798752746,Existing,True,Urip Sumoharjo 2,EKSISTING,Kepatihan Wetan,Jebres,Solo,17.32635660095654,True
+n7457621653,n7457621653,SD Warga,Pendidikan,SEKOLAH,school,Surakarta,Jebres,Sudiroprajan,,,Existing,False,,,,,,13.958508372974993,True
+w535209551,w535209551,SMP Kalam Kudus Surakarta,Pendidikan,,school,Surakarta,Pasar Kliwon,Gajahan,,,Existing,False,,,,,,25.688263620466422,True
+w536464034,w536464034,SD Muhammadiyah 7 Joyosuran Surakarta,Pendidikan,,school,Surakarta,Pasar Kliwon,Joyosuran,H042,397.0941809512115,Existing,True,SMK N 3 Surakarta 2,EKSISTING,Danakusuman,Serengan,Solo,8.325000429900358,True
+w580026327,w580026327,Pusdiktop TNI AD Baluwarti Surakarta,Pendidikan,,school,Surakarta,Pasar Kliwon,Baluwarti,,,Existing,False,,,,,,18.768080329513825,True
+w554232323,w554232323,SD Marsudirini Surakarta,Pendidikan,,school,Surakarta,Pasar Kliwon,Kampung Baru,,,Existing,False,,,,,,37.33594861963654,True
+w648353764,w648353764,SMP Kanisius 1 Surakarta,Pendidikan,,school,Surakarta,Pasar Kliwon,Kampung Baru,,,Existing,False,,,,,,26.07914501809659,True
+w554232316,w554232316,Taman Kanak - Kanak Marsudirini Surakarta,Pendidikan,,school,Surakarta,Pasar Kliwon,Kampung Baru,,,Existing,False,,,,,,29.187760283250178,True
+w554232319,w554232319,SD Pangudi Luhur Surakarta,Pendidikan,,school,Surakarta,Pasar Kliwon,Kampung Baru,,,Existing,False,,,,,,22.47085460446588,True
+n4140276666,n4140276666,smk 1 surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Kedung Lumbu,H050,297.182183786825,Existing,True,Pertigaan Lodji Wetan,EKSISTING,Kedung Lumbu,Pasar Kliwon,Solo,26.464095977853102,True
+n4140276667,n4140276667,smp n 11 surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Kedung Lumbu,H050,345.71936556578754,Existing,True,Pertigaan Lodji Wetan,EKSISTING,Kedung Lumbu,Pasar Kliwon,Solo,29.351712287802904,True
+w665219167,w665219167,SMP Muhammadiyah 1 Surakarta,Pendidikan,,school,Surakarta,Pasar Kliwon,Kampung Baru,H053,152.2839125715105,Existing,True,Kantor Pos,EKSISTING,Kampung Baru,Pasar Kliwon,Solo,24.538430559449168,True
+w671002922,w671002922,SMA,Pendidikan,,school,Surakarta,Pasar Kliwon,Sangkrah,,,Existing,False,,,,,,35.92390946942025,True
+n9787216122,n9787216122,SD N Pasarkliwon 01,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Kedung Lumbu,H048,94.7446434947092,Existing,True,Pasar Kliwon 2,EKSISTING,Kedung Lumbu,Pasar Kliwon,Solo,8.17115634205468,True
+n9787216123,n9787216123,SMP Al-Irsyad,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Kedung Lumbu,H048,177.5722006084075,Existing,True,Pasar Kliwon 2,EKSISTING,Kedung Lumbu,Pasar Kliwon,Solo,12.84204228421618,True
+n4231199098,n4231199098,SD Dadapsari,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Kedung Lumbu,,,Existing,False,,,,,,11.173421356346385,True
+n4231199100,n4231199100,Sekolah Luar Biasa Harmony,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Sangkrah,,,Existing,False,,,,,,4.450639386724395,True
+n9787199303,n9787199303,Asrama Putri 03 SMA MTA Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,Existing,False,,,,,,9.277550605156716,True
+n9787199305,n9787199305,SMA Muhammadiyah 23 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,Existing,False,,,,,,10.02035430208062,True
+n9787199289,n9787199289,SD N Wiropaten 02,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,Existing,False,,,,,,21.311429598653543,True
+n9787199301,n9787199301,SD IT MTA Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,Existing,False,,,,,,7.824048388402409,True
+n9787199313,n9787199313,SMP 06 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,Existing,False,,,,,,12.891226011517016,True
+n9787199314,n9787199314,SKB Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,Existing,False,,,,,,15.170059254565476,True
+n9787199306,n9787199306,SD N Kanisius Semanggi 02,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,Existing,False,,,,,,20.844019729823305,True
+n9787199308,n9787199308,SD Al-Islam 06 Al-Fajar,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,Existing,False,,,,,,15.04321382904504,True
+w410986216,w410986216,MA mu'allimin-Muhammadiyah,Pendidikan,,school,Surakarta,Pasar Kliwon,Sangkrah,,,Existing,False,,,,,,14.967362665033153,True
+w457121809,w457121809,SD Demangan,Pendidikan,,school,Surakarta,Pasar Kliwon,Sangkrah,,,Existing,False,,,,,,27.510826012458995,True
+n9787199315,n9787199315,SMA Islam Diponegoro,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Pasar Kliwon,H046,314.4489472379979,Existing,True,RS Kustati A,EKSISTING,Pasar Kliwon,Pasar Kliwon,Solo,12.18534661743599,True
+n9787199316,n9787199316,SD N Gurawan 65 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,H046,391.5197514605595,Existing,True,RS Kustati A,EKSISTING,Pasar Kliwon,Pasar Kliwon,Solo,20.70532026360614,True
+n4533166989,n4533166989,MA Mu'alimin,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Sangkrah,,,Existing,False,,,,,,15.47252348121322,True
+n9787199267,n9787199267,SD N Sawahan 02,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Sangkrah,,,Existing,False,,,,,,10.061439617858694,True
+w457994397,w457994397,SD 2 Sawahan,Pendidikan,,school,Surakarta,Pasar Kliwon,Sangkrah,,,Existing,False,,,,,,0.23668311255922347,True
+n4529444626,n4529444626,sd demangan no.195,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Sangkrah,,,Existing,False,,,,,,25.77405700648459,True
+w531933218,w531933218,MI Ahmad Maryam,Pendidikan,,school,Surakarta,Pasar Kliwon,Semanggi,,,Existing,False,,,,,,5.212347543947478,True
+w531933220,w531933220,MI Ahmad Maryam,Pendidikan,,school,Surakarta,Pasar Kliwon,Semanggi,,,Existing,False,,,,,,7.80701415844114,True
+n9787199273,n9787199273,Islamic Primary School Tjokroaminoto,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Sangkrah,,,Existing,False,,,,,,7.734829749004582,True
+r8210769,r8210769,SMA Majlis Tafsir Al Qur'an Surakarta,Pendidikan,,school,Surakarta,Pasar Kliwon,Semanggi,,,Existing,False,,,,,,28.725453801496496,True
+n9787199282,n9787199282,SD N Losari,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,Existing,False,,,,,,22.166305772735374,True
+n9787199284,n9787199284,MI Ahmad Maryam Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,Existing,False,,,,,,8.14774590261325,True
+w535111744,w535111744,MI Ahmad Maryam,Pendidikan,,school,Surakarta,Pasar Kliwon,Semanggi,,,Existing,False,,,,,,9.34479773943595,True
+w1443187093,w1443187093,ASRAMA PUTRI 1 SMA MTA SURAKARTA,Pendidikan,,school,Surakarta,Pasar Kliwon,Semanggi,,,Existing,False,,,,,,15.277399742771328,True
+n9787199298,n9787199298,Asrama Putera SMA MTA Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,Existing,False,,,,,,24.44270088161644,True
+n11384878601,n11384878601,SMP Negeri 2 Selogiri,Pendidikan,SEKOLAH,school,Wonogiri,Selogiri,Pule,,,Existing,False,,,,,,34.52488899395277,True
+n9787199295,n9787199295,SMA MTA Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,Existing,False,,,,,,26.62280584636698,True
+n9787199296,n9787199296,Asrama Putri SMA MTA Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,Existing,False,,,,,,18.75155468104048,True
+n10185639891,n10185639891,SD Negeri 2 Wonokarto,Pendidikan,SEKOLAH,school,Wonogiri,Wonogiri,Wonokarto,,,Existing,False,,,,,,16.76510215837958,True
+n11384878602,n11384878602,SDN 1 Pule,Pendidikan,SEKOLAH,school,Wonogiri,Selogiri,Pule,,,Existing,False,,,,,,21.20341147775917,True
+n11853267176,n11853267176,SMA Kristen Wonogiri,Pendidikan,SEKOLAH,school,Wonogiri,Wonogiri,Giripurwo,,,Existing,False,,,,,,12.933589023302076,True
+w580001830,w580001830,SDN Bibis Kulon,Pendidikan,,school,Surakarta,Banjarsari,Gilingan,H061,158.70602384560425,Existing,True,Sentra IKM Mebel Srikayu 2,EKSISTING,Gilingan,Banjarsari,Solo,20.539356946849047,True
+w580012223,w580012223,TPA Nurul Huda Nusukan,Pendidikan,,school,Surakarta,Banjarsari,Nusukan,,,Existing,False,,,,,,6.897284649650496,True
+w274295920,w274295920,SMA Negeri 1 Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Gilingan,,,Existing,False,,,,,,67.39918463851193,True
+n4052305106,n4052305106,SDN Tirtoyoso,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Gilingan,H065,370.7262922080042,Existing,True,Terminal Tirtonadi,EKSISTING,Gilingan,Banjarsari,Solo,19.63775722495834,True
+n4052331293,n4052331293,SLB. B-Yayasan Rehabilitasi Tuna Rungu,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Gilingan,,,Existing,False,,,,,,4.71750265366632,True
+w580020509,w580020509,SD Negeri Cemara Dua No.13 Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Gilingan,,,Existing,False,,,,,,9.344066452464823,True
+n2059178825,n2059178825,SMA Negeri 1 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Gilingan,,,Existing,False,,,,,,22.283579609915535,True
+n8756956801,n8756956801,SMA Negeri 2 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Gilingan,,,Existing,False,,,,,,15.002369209026496,True
+n9783253678,n9783253678,SD N Cengklik,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,Existing,False,,,,,,41.62150860267661,True
+n4068234526,n4068234526,SDN Cindirejo,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Gilingan,,,Existing,False,,,,,,21.34137695869255,True
+n4068234527,n4068234527,SDN Cindirejo,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Gilingan,,,Existing,False,,,,,,22.399475438250906,True
+n9783253684,n9783253684,AT-UB Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,Existing,False,,,,,,15.048587561236259,True
+n9784408213,n9784408213,SD N Bibis Wetan,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Gilingan,H061,270.8612328655708,Existing,True,Sentra IKM Mebel Srikayu 2,EKSISTING,Gilingan,Banjarsari,Solo,23.526599857435443,True
+n9783253681,n9783253681,SLB E Bina Putera,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,Existing,False,,,,,,6.002725490729746,True
+n9783253682,n9783253682,STMIK Adi Unggul Bhirawa,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,Existing,False,,,,,,16.788758870702125,True
+w274295570,w274295570,SMP Negeri 1 Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Manahan,,,Existing,False,,,,,,38.9959728874881,True
+w579884810,w579884810,SDI Al Fattah,Pendidikan,,school,Surakarta,Banjarsari,Manahan,,,Existing,False,,,,,,14.803843043598896,True
+w329891283,w329891283,SMP Pangudi Luhur Bintang Laut Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Keprabon,,,Existing,False,,,,,,36.136172752856865,True
+n4498393189,n4498393189,MTA pusat,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Keprabon,,,Existing,False,,,,,,34.21972482550262,True
+w1220662271,w1220662271,SMA Negeri 4 Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Manahan,,,Existing,False,,,,,,17.829674751792673,True
+w1445807841,w1445807841,SDN Manahan Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Manahan,,,Existing,False,,,,,,20.18974001941521,True
+w606867958,w606867958,SMK Negeri 2 Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Manahan,,,Existing,False,,,,,,29.456788148971047,True
+w636440734,w636440734,SD Kristen Kalam Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Manahan,,,Existing,False,,,,,,40.655231195331126,True
+n9789389248,n9789389248,SD N Purworejo No. 35 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Manahan,,,Existing,False,,,,,,15.106457388733698,True
+n9789389251,n9789389251,SMP Al-Azhar Syifa Budi Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Manahan,,,Existing,False,,,,,,10.216800796044474,True
+n9789278016,n9789278016,SD Kristen Manahan,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Manahan,,,Existing,False,,,,,,25.445494498601143,True
+n9789389245,n9789389245,SMK N Tunas Harapan 02,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Manahan,,,Existing,False,,,,,,40.24879121819364,True
+n9783077683,n9783077683,Nusukan Elementary School,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,Existing,False,,,,,,24.05585939197251,True
+n9783077684,n9783077684,"SD N 02 Prawit, Surakarta",Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,Existing,False,,,,,,24.73918959856832,True
+n9822012122,n9822012122,Focus Independent School Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Manahan,,,Existing,False,,,,,,20.859893284045828,True
+n9783077672,n9783077672,SD N Praon No. 223,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,Existing,False,,,,,,7.678124799724247,True
+n9783077697,n9783077697,"SD N 03 Nusukan, Surakarta",Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,Existing,False,,,,,,23.967912973865293,True
+n9783077707,n9783077707,Sekolah Design Solo,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,Existing,False,,,,,,9.81836941032524,True
+n9783077690,n9783077690,"SD N Nusukan Barat, Surakarta",Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,Existing,False,,,,,,24.07216301438365,True
+n9783077695,n9783077695,SMK Kesehatan Mandala Bhakti Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,Existing,False,,,,,,12.321684432044002,True
+n9783253675,n9783253675,Collage of Economics Atma Bakti,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,Existing,False,,,,,,16.029926891293282,True
+n9783253676,n9783253676,SMA N 05 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,Existing,False,,,,,,44.780613300876524,True
+n9783077710,n9783077710,SD N 01 Nayu Barat,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,Existing,False,,,,,,25.476465194751967,True
+n9783077711,n9783077711,SD N 02 Nayu Barat,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,Existing,False,,,,,,32.84251645334881,True
+n9783253695,n9783253695,SD Kristen Setabelan 01 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,Existing,False,,,,,,30.928403528962974,True
+w412965390,w412965390,TK Kristen Kalam Kudus Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Setabelan,,,Existing,False,,,,,,19.78417776595461,True
+n9783253679,n9783253679,SMA N 06 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,Existing,False,,,,,,20.00381560945937,True
+n9783253686,n9783253686,SLB C YSSD,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,Existing,False,,,,,,32.925879094013744,True
+w486934807,w486934807,Dinas Pendidikan Kota Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Setabelan,,,Existing,False,,,,,,20.2862216682357,True
+w1219892662,w1219892662,SMP Negeri 4 Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Setabelan,,,Existing,False,,,,,,32.00256780875892,True
+w486934802,w486934802,SD Lazuardi Kamila GIS,Pendidikan,,school,Surakarta,Banjarsari,Setabelan,,,Existing,False,,,,,,33.30861630682919,True
+w486934805,w486934805,SMP Kristen 1 Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Setabelan,,,Existing,False,,,,,,36.887656552350286,True
+n5922062385,n5922062385,SMP Negeri 8 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Jebres,Jebres,,,Existing,False,,,,,,30.26008630540054,True
+w580004955,w580004955,SMA Widya Wacana Surakarta,Pendidikan,,school,Surakarta,Jebres,Purwodiningratan,,,Existing,False,,,,,,17.668452683552406,True
+w1416534820,w1416534820,SMP Widya Wacana Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Setabelan,,,Existing,False,,,,,,34.889605341716994,True
+w463564041,w463564041,SMA Negeri 3 Surakarta,Pendidikan,,school,Surakarta,Jebres,Purwodiningratan,,,Existing,False,,,,,,26.831774040631036,True
+r6934768,r6934768,SD Negeri Gayam I,Pendidikan,,school,Sukoharjo,Sukoharjo,Gayam,,,Existing,False,,,,,,16.367836336777863,True
+w1110663169,w1110663169,SMK Negeri 1 Sukoharjo,Pendidikan,,school,Sukoharjo,Bendosari,Jombor,H023,309.76114601663096,Existing,True,SMK N 1 Sukoharjo 2,EKSISTING,Jombor,Bendosari,Sukoharjo,36.19337598314608,True
+n8165065599,n8165065599,Sekolah CT ARSA Sukoharjo,Pendidikan,SEKOLAH,school,Sukoharjo,Bendosari,Sidorejo,H025,308.5669300339015,Existing,True,SMA CT Arsa 2,EKSISTING,Jombor,Bendosari,Sukoharjo,10.331986243104373,True
+n12877104186,n12877104186,SDN Kwarasan 03,Pendidikan,SEKOLAH,school,Sukoharjo,Grogol,Kwarasan,,,Existing,False,,,,,,22.16186156106165,True
+w1110661177,w1110661177,SMP Negeri 3 Sukoharjo,Pendidikan,,school,Sukoharjo,Sukoharjo,Gayam,,,Existing,False,,,,,,38.27703434782509,True
+w264254064,w264254064,SDN Nguter 03,Pendidikan,,school,Sukoharjo,Nguter,Nguter,,,Existing,False,,,,,,20.019887343878718,True
+w427936896,w427936896,SMP Negeri 1 Nguter,Pendidikan,,school,Sukoharjo,Nguter,Nguter,H010,153.38821391470896,Existing,True,SMP N 1 Nguter 2,EKSISTING,Nguter,Nguter,Sukoharjo,30.408819091951457,True
+n4599702149,n4599702149,Tarakanita School,Pendidikan,SEKOLAH,school,Sukoharjo,Grogol,Madegondo,,,Existing,False,,,,,,41.76336548828573,True
+w1201026208,w1201026208,MI At Taqwa Nguter,Pendidikan,,school,Sukoharjo,Nguter,Nguter,,,Existing,False,,,,,,21.034103002393866,True
+w427936897,w427936897,SD Negeri Nguter 2,Pendidikan,,school,Sukoharjo,Nguter,Nguter,H010,54.23933447641103,Existing,True,SMP N 1 Nguter 2,EKSISTING,Nguter,Nguter,Sukoharjo,31.786585817704566,True
+w427937270,w427937270,SD Negeri Nguter I,Pendidikan,,school,Sukoharjo,Nguter,Nguter,H010,375.52255149207,Existing,True,SMP N 1 Nguter 2,EKSISTING,Nguter,Nguter,Sukoharjo,35.68387242313446,True
+w470891884,w470891884,SMK Muhammadiyah 1 Sukoharjo,Pendidikan,,school,Sukoharjo,Sukoharjo,Jetis,,,Existing,False,,,,,,21.49743955529394,True
+w708213817,w708213817,SMP Negeri 7 Sukoharjo,Pendidikan,,school,Sukoharjo,Sukoharjo,Bulakrejo,,,Existing,False,,,,,,14.900055809039674,True
+r6934812,r6934812,SMK Bina Patria 1 Sukoharjo,Pendidikan,,school,Sukoharjo,Sukoharjo,Joho,,,Existing,False,,,,,,49.837670201487384,True
+r6930777,r6930777,SMP Negeri 1 Sukoharjo,Pendidikan,,school,Sukoharjo,Sukoharjo,Jetis,,,Existing,False,,,,,,53.74007268238179,True
+r6930778,r6930778,SMP Negeri 2 Sukoharjo,Pendidikan,,school,Sukoharjo,Sukoharjo,Jetis,,,Existing,False,,,,,,49.81857760075025,True
+r6930776,r6930776,SMA Negeri 1 Sukoharjo,Pendidikan,,school,Sukoharjo,Sukoharjo,Jetis,,,Existing,False,,,,,,54.19564571270676,True
+w470500770,w470500770,Gedung Baru,Belum diklasifikasi,,,Sukoharjo,Sukoharjo,Jetis,,,Existing,False,,,,,,95.32625341253436,True
+w470500793,w470500793,Masjid Darussalam SMAN 1 Sukoharjo,Belum diklasifikasi,,,Sukoharjo,Sukoharjo,Jetis,,,Existing,False,,,,,,13.159484790610575,True
+w1109895073,w1109895073,RS PKU Muhammadiyah Selogiri,Kesehatan,,hospital,Wonogiri,Selogiri,Nambangan,,,Existing,False,,,,,,41.07123638359399,True
+w535045567,w535045567,Posyandu Melati Joyosuran,Kesehatan,,clinic,Surakarta,Pasar Kliwon,Joyosuran,,,Existing,False,,,,,,7.599477823759857,True
+n9787199287,n9787199287,Rumah Sakit PKU Muhammadiyah,Kesehatan,RS,hospital,Surakarta,Pasar Kliwon,Semanggi,,,Existing,False,,,,,,18.125036476417627,True
+w1110656488,w1110656488,RS PKU Muhammadiyah Wonogiri,Kesehatan,,hospital,Wonogiri,Wonogiri,Giripurwo,,,Existing,False,,,,,,29.871665485214837,True
+w1046406486,w1046406486,Joyo Alkes,Kesehatan,,hospital,Sukoharjo,Bendosari,Toriyo,,,Existing,False,,,,,,13.047080228418107,True
+n4707633089,n4707633089,Kustati,Kesehatan,RS,hospital,Surakarta,Pasar Kliwon,Pasar Kliwon,H046,392.59577959196497,Existing,True,RS Kustati A,EKSISTING,Pasar Kliwon,Pasar Kliwon,Solo,17.135184065021484,True
+w255401738,w255401738,RS Marga Husada Wonogiri,Kesehatan,,hospital,Wonogiri,Selogiri,Kaliancar,,,Existing,False,,,,,,38.306954114509516,True
+w255401747,w255401747,RSUD dr. Soediran Mangun Sumarso Wonogiri,Kesehatan,,hospital,Wonogiri,Wonogiri,Giriwono,H002,398.76498101374284,Existing,True,Giriwono 2,EKSISTING,Giriwono,Wonogiri,Wonogiri,70.95467677788925,True
+n11853267185,n11853267185,RS PKU Muhammadiyah Wonogiri,Kesehatan,RS,hospital,Wonogiri,Wonogiri,Giripurwo,,,Existing,False,,,,,,26.58362519505356,True
+w1455742112,w1455742112,RSU Indriati Solo Baru,Kesehatan,,hospital,Sukoharjo,Grogol,Langenharjo,,,Existing,False,,,,,,30.698105263529243,True
+r6934767,r6934767,Kompleks RSUD DKR Sukoharjo,Kesehatan,,hospital,Sukoharjo,Sukoharjo,Gayam,,,Existing,False,,,,,,10.905447579457782,True
+n4052305104,n4052305104,Posyandu Permata Bunda,Kesehatan,KLINIK,clinic,Surakarta,Banjarsari,Manahan,H065,393.79917657745,Existing,True,Terminal Tirtonadi,EKSISTING,Gilingan,Banjarsari,Solo,11.65688149320647,True
+n9784408212,n9784408212,PUSKESMAS Gilingan,Kesehatan,KLINIK,clinic,Surakarta,Banjarsari,Gilingan,H061,387.28335942507846,Existing,True,Sentra IKM Mebel Srikayu 2,EKSISTING,Gilingan,Banjarsari,Solo,24.20996871706116,True
+n4052331290,n4052331290,Rumah Sakit Brayat Minulya,Kesehatan,RS,hospital,Surakarta,Banjarsari,Manahan,,,Existing,False,,,,,,41.79509033078226,True
+n4052331291,n4052331291,Rumah Sakit Brayat Minulya,Kesehatan,RS,hospital,Surakarta,Banjarsari,Manahan,,,Existing,False,,,,,,32.172989841124135,True
+n2714591723,n2714591723,AFIYAH INSANI - IBU HARTINI,Kesehatan,RS,hospital,Sukoharjo,Nguter,Nguter,,,Existing,False,,,,,,3.625688004595579,True
+n7469450808,n7469450808,Royal Baby Spa,Kesehatan,RS,hospital,Sukoharjo,Sukoharjo,Joho,,,Existing,False,,,,,,7.887524536550637,True
+n8165172408,n8165172408,Rumah Sakit Nirmala Suri,Kesehatan,RS,hospital,Sukoharjo,Bendosari,Sidorejo,,,Existing,False,,,,,,42.282497568230305,True
+w1155620714,w1155620714,She Jum,Kesehatan,,clinic,Surakarta,Banjarsari,Manahan,,,Existing,False,,,,,,8.052702368720636,True
+n9789389250,n9789389250,Klinik Tanihara,Kesehatan,KLINIK,clinic,Surakarta,Banjarsari,Manahan,,,Existing,False,,,,,,9.733899538422595,True
+n9822011343,n9822011343,Puskesmas Manahan,Kesehatan,RS,hospital,Surakarta,Banjarsari,Manahan,,,Existing,False,,,,,,17.506760724059916,True
+n9783077676,n9783077676,PUSKESMAS Pembantu Minapadi,Kesehatan,KLINIK,clinic,Surakarta,Banjarsari,Nusukan,,,Existing,False,,,,,,16.27186897287535,True
+n9783077687,n9783077687,UPT PUSKESMAS Nusukan,Kesehatan,KLINIK,clinic,Surakarta,Banjarsari,Nusukan,,,Existing,False,,,,,,19.863729920624973,True
+n9783077693,n9783077693,Klinik Sriwijaya,Kesehatan,KLINIK,clinic,Surakarta,Banjarsari,Nusukan,,,Existing,False,,,,,,12.334975810791061,True
+n9783253674,n9783253674,PUSKESMAS Pembantu Cengklik,Kesehatan,KLINIK,clinic,Surakarta,Banjarsari,Nusukan,,,Existing,False,,,,,,8.642736285790155,True
+r8209601,r8209601,Puskesmas Setabelan,Kesehatan,,clinic,Surakarta,Banjarsari,Setabelan,,,Existing,False,,,,,,17.498347598720468,True
+n4134668843,n4134668843,Nakamura Holistic Therapy,Kesehatan,KLINIK,clinic,Surakarta,Banjarsari,Setabelan,,,Existing,False,,,,,,11.764057720244091,True
+w536320225,w536320225,Swd,Kesehatan,,clinic,Surakarta,Jebres,Jebres,,,Existing,False,,,,,,9.34272520335618,True
+w670874994,w670874994,Puskesmas Ngoresan,Kesehatan,,clinic,Surakarta,Jebres,Jebres,,,Existing,False,,,,,,13.05883047718167,True
+n9784408221,n9784408221,PUSKESMAS Pembantu Kandang Sapi,Kesehatan,KLINIK,clinic,Surakarta,Jebres,Jebres,,,Existing,False,,,,,,14.929886137770918,True
+n9784586732,n9784586732,Klinik Pratama Aisyiyah,Kesehatan,KLINIK,clinic,Surakarta,Jebres,Jebres,,,Existing,False,,,,,,20.021249727435038,True
+n9823965410,n9823965410,Dr Norma Aesthetic Clinic,Kesehatan,KLINIK,clinic,Surakarta,Jebres,Purwodiningratan,H059,218.33560880084326,Existing,True,Jebres 2,EKSISTING,Tegalharjo,Jebres,Solo,5.881244531419165,True
+n9837940810,n9837940810,Bidan Selfi Rawung SKM Jebres,Kesehatan,KLINIK,clinic,Surakarta,Jebres,Jebres,,,Existing,False,,,,,,4.930351311376889,True
+n9837927182,n9837927182,Rumah Bersalin Bunda,Kesehatan,RS,hospital,Surakarta,Jebres,Tegalharjo,H058,142.38668467158428,Existing,True,Mesen 2,EKSISTING,Purwodiningratan,Jebres,Solo,5.928125861552093,True
+n4123315104,n4123315104,Klinik Tusuk Jarum,Kesehatan,KLINIK,clinic,Surakarta,Jebres,Sudiroprajan,H050,294.09485770549605,Existing,True,Pertigaan Lodji Wetan,EKSISTING,Kedung Lumbu,Pasar Kliwon,Solo,7.383132898213138,True
+w535243348,w535243348,Vita Min,Kesehatan,,clinic,Surakarta,Pasar Kliwon,Baluwarti,,,Existing,False,,,,,,9.557983544489442,True
+n8165065598,n8165065598,BPN Sukoharjo,Perkantoran,KANTOR,,Sukoharjo,Bendosari,Sidorejo,H025,119.0007825275547,Existing,True,SMA CT Arsa 2,EKSISTING,Jombor,Bendosari,Sukoharjo,18.20755383585613,True
+n9857371424,n9857371424,Unit Layanan Paspor Kantor Imigrasi Surakarta,Perkantoran,KANTOR,,Sukoharjo,Grogol,Madegondo,,,Existing,False,,,,,,14.8501180059087,True
+n11101742406,n11101742406,Kantor Pelayanan Pajak Pratama Sukoharjo,Perkantoran,KANTOR,,Sukoharjo,Sukoharjo,Sukoharjo,,,Existing,False,,,,,,23.55083527544859,True
+n11101767505,n11101767505,SAMSAT Sukoharjo,Perkantoran,KANTOR,,Sukoharjo,Sukoharjo,Sukoharjo,,,Existing,False,,,,,,20.243231718106244,True
+n5362507121,n5362507121,DPUPR Sukoharjo,Perkantoran,KANTOR,,Sukoharjo,Sukoharjo,Joho,,,Existing,False,,,,,,36.53819121930213,True
+n4052305100,n4052305100,PDAM,Perkantoran,KANTOR,,Surakarta,Banjarsari,Gilingan,,,Existing,False,,,,,,8.925614604742613,True
+n4739270331,n4739270331,balai desa kelurahan joho,Perkantoran,KANTOR,,Sukoharjo,Sukoharjo,Joho,,,Existing,False,,,,,,12.376061805119274,True
+n9838032924,n9838032924,Badan Penerus Pembudayaan Kejuangan Kota Surakarta,Perkantoran,KANTOR,,Surakarta,Pasar Kliwon,Kedung Lumbu,H049,328.50045440078355,Existing,True,Luwes,EKSISTING,Kedung Lumbu,Pasar Kliwon,Solo,30.675523884588628,True
+n4545198090,n4545198090,Dinas Tenaga Kerja dan Transmigrasi Kabupaten Wonogiri,Perkantoran,KANTOR,,Wonogiri,Wonogiri,Giripurwo,,,Existing,False,,,,,,12.845424263200039,True
+n4529446277,n4529446277,kelurahan sangkrah,Perkantoran,KANTOR,,Surakarta,Pasar Kliwon,Sangkrah,,,Existing,False,,,,,,10.471569165467834,True
+n9837684467,n9837684467,BBRSBD Prof Dr Soeharso,Perkantoran,KANTOR,,Surakarta,Jebres,Jebres,,,Existing,False,,,,,,6.581299882928551,True
+n9784408203,n9784408203,Pasar Gilingan,Pasar,PASAR,marketplace,Surakarta,Banjarsari,Gilingan,H064,364.47231955905426,Existing,True,Simpang Gilingan 2,EKSISTING,Gilingan,Banjarsari,Solo,15.46364621739286,True
+n12842269973,n12842269973,Pasar Triwindu,Pasar,PASAR,marketplace,Surakarta,Banjarsari,Keprabon,,,Existing,False,,,,,,20.140121194360876,True
+w427941215,w427941215,Pasar Nguter,Pasar,,marketplace,Sukoharjo,Nguter,Nguter,H009,152.0082161656494,Existing,True,Pasar Nguter 2,EKSISTING,Nguter,Nguter,Sukoharjo,23.114161611063324,True
+w401545314,w401545314,Pasar Ir. Soekarno Sukoharjo,Pasar,,marketplace,Sukoharjo,Sukoharjo,Sukoharjo,,,Existing,False,,,,,,46.204186113504534,True
+n9787199278,n9787199278,Pasar Sampangan,Pasar,PASAR,marketplace,Surakarta,Pasar Kliwon,Semanggi,,,Existing,False,,,,,,13.106913471598759,True
+n3319006678,n3319006678,Ps. Gemblegan,Pasar,PASAR,marketplace,Surakarta,Serengan,Danukusuman,,,Existing,False,,,,,,39.232780189340914,True
+n3472766134,n3472766134,Pasar Cinderamata,Pasar,PASAR,marketplace,Surakarta,Pasar Kliwon,Kauman,H052,396.2288180117431,Existing,True,Benteng Vastenburg,EKSISTING,Kedung Lumbu,Pasar Kliwon,Solo,4.997293795184587,True
+n9787216126,n9787216126,Pasar Kliwon Surakarta,Pasar,PASAR,marketplace,Surakarta,Pasar Kliwon,Kedung Lumbu,H048,42.04135026173536,Existing,True,Pasar Kliwon 2,EKSISTING,Kedung Lumbu,Pasar Kliwon,Solo,19.050227173027796,True
+n9784408216,n9784408216,SMP Muhammadiyah 07 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Jebres,Jebres,,,Existing,False,,,,,,17.821238657805406,True
+n9784408217,n9784408217,SD Muhammadiyah 04,Pendidikan,SEKOLAH,school,Surakarta,Jebres,Jebres,,,A1,False,,,,,,27.279071731340377,True
+w1515257755,w1515257755,SD Negeri Gulon,Pendidikan,,school,Surakarta,Jebres,Jebres,,,A1,False,,,,,,26.814650727351257,True
+n5922062386,n5922062386,SD Negeri Petoran,Pendidikan,SEKOLAH,school,Surakarta,Jebres,Jebres,,,A1,False,,,,,,9.274795230184129,True
+n9821467979,n9821467979,SMP - SMA Warga Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Jebres,Tegalharjo,C00370,301.6616064108895,A1,True,C00370 - Tegalharjo,KANDIDAT,Tegalharjo,Jebres,Surakarta,20.826816148524614,True
+w345950975,w345950975,SMK Kasatriyan Kraton Surakarta,Pendidikan,,school,Surakarta,Pasar Kliwon,Baluwarti,,,A1,False,,,,,,18.703487565970892,True
+w580013822,w580013822,SMKN 8 Surakarta,Pendidikan,,school,Surakarta,Jebres,Kepatihan Wetan,C00362,309.5769823511505,A1,True,C00362 - Kepatihan Wetan,KANDIDAT,Kepatihan Wetan,Jebres,Surakarta,17.32635660095654,True
+n7457621653,n7457621653,SD Warga,Pendidikan,SEKOLAH,school,Surakarta,Jebres,Sudiroprajan,,,A1,False,,,,,,13.958508372974993,True
+w535209551,w535209551,SMP Kalam Kudus Surakarta,Pendidikan,,school,Surakarta,Pasar Kliwon,Gajahan,,,A1,False,,,,,,25.688263620466422,True
+w536464034,w536464034,SD Muhammadiyah 7 Joyosuran Surakarta,Pendidikan,,school,Surakarta,Pasar Kliwon,Joyosuran,C00323,339.4751485343914,A1,True,C00323 - Danukusuman,KANDIDAT,Danukusuman,Serengan,Surakarta,8.325000429900358,True
+w580026327,w580026327,Pusdiktop TNI AD Baluwarti Surakarta,Pendidikan,,school,Surakarta,Pasar Kliwon,Baluwarti,,,A1,False,,,,,,18.768080329513825,True
+w554232323,w554232323,SD Marsudirini Surakarta,Pendidikan,,school,Surakarta,Pasar Kliwon,Kampung Baru,,,A1,False,,,,,,37.33594861963654,True
+w648353764,w648353764,SMP Kanisius 1 Surakarta,Pendidikan,,school,Surakarta,Pasar Kliwon,Kampung Baru,,,A1,False,,,,,,26.07914501809659,True
+w554232316,w554232316,Taman Kanak - Kanak Marsudirini Surakarta,Pendidikan,,school,Surakarta,Pasar Kliwon,Kampung Baru,,,A1,False,,,,,,29.187760283250178,True
+w554232319,w554232319,SD Pangudi Luhur Surakarta,Pendidikan,,school,Surakarta,Pasar Kliwon,Kampung Baru,,,A1,False,,,,,,22.47085460446588,True
+n4140276666,n4140276666,smk 1 surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Kedung Lumbu,C00345,349.1218111455359,A1,True,C00345 - Kedung Lumbu,KANDIDAT,Kedung Lumbu,Pasar Kliwon,Surakarta,26.464095977853102,True
+n4140276667,n4140276667,smp n 11 surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Kedung Lumbu,C00345,397.6589929244984,A1,True,C00345 - Kedung Lumbu,KANDIDAT,Kedung Lumbu,Pasar Kliwon,Surakarta,29.351712287802904,True
+w665219167,w665219167,SMP Muhammadiyah 1 Surakarta,Pendidikan,,school,Surakarta,Pasar Kliwon,Kampung Baru,C00352,147.76062107277608,A1,True,C00352 - Kedung Lumbu,KANDIDAT,Kedung Lumbu,Pasar Kliwon,Surakarta,24.538430559449168,True
+w671002922,w671002922,SMA,Pendidikan,,school,Surakarta,Pasar Kliwon,Sangkrah,,,A1,False,,,,,,35.92390946942025,True
+n9787216122,n9787216122,SD N Pasarkliwon 01,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Kedung Lumbu,C00340,74.46617786126586,A1,True,C00340 - Kedung Lumbu,KANDIDAT,Kedung Lumbu,Pasar Kliwon,Surakarta,8.17115634205468,True
+n9787216123,n9787216123,SMP Al-Irsyad,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Kedung Lumbu,C00342,147.2059431763775,A1,True,C00342 - Kedung Lumbu,KANDIDAT,Kedung Lumbu,Pasar Kliwon,Surakarta,12.84204228421618,True
+n4231199098,n4231199098,SD Dadapsari,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Kedung Lumbu,C00342,349.7851788368234,A1,True,C00342 - Kedung Lumbu,KANDIDAT,Kedung Lumbu,Pasar Kliwon,Surakarta,11.173421356346385,True
+n4231199100,n4231199100,Sekolah Luar Biasa Harmony,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Sangkrah,,,A1,False,,,,,,4.450639386724395,True
+n9787199303,n9787199303,Asrama Putri 03 SMA MTA Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,A1,False,,,,,,9.277550605156716,True
+n9787199305,n9787199305,SMA Muhammadiyah 23 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,A1,False,,,,,,10.02035430208062,True
+n9787199289,n9787199289,SD N Wiropaten 02,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,A1,False,,,,,,21.311429598653543,True
+n9787199301,n9787199301,SD IT MTA Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,A1,False,,,,,,7.824048388402409,True
+n9787199313,n9787199313,SMP 06 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,A1,False,,,,,,12.891226011517016,True
+n9787199314,n9787199314,SKB Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,A1,False,,,,,,15.170059254565476,True
+n9787199306,n9787199306,SD N Kanisius Semanggi 02,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,A1,False,,,,,,20.844019729823305,True
+n9787199308,n9787199308,SD Al-Islam 06 Al-Fajar,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,A1,False,,,,,,15.04321382904504,True
+w410986216,w410986216,MA mu'allimin-Muhammadiyah,Pendidikan,,school,Surakarta,Pasar Kliwon,Sangkrah,,,A1,False,,,,,,14.967362665033153,True
+w457121809,w457121809,SD Demangan,Pendidikan,,school,Surakarta,Pasar Kliwon,Sangkrah,,,A1,False,,,,,,27.510826012458995,True
+n9787199315,n9787199315,SMA Islam Diponegoro,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Pasar Kliwon,C00334,288.5045108104048,A1,True,C00334 - Pasar Kliwon,KANDIDAT,Pasar Kliwon,Pasar Kliwon,Surakarta,12.18534661743599,True
+n9787199316,n9787199316,SD N Gurawan 65 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,C00334,365.5753150329664,A1,True,C00334 - Pasar Kliwon,KANDIDAT,Pasar Kliwon,Pasar Kliwon,Surakarta,20.70532026360614,True
+n4533166989,n4533166989,MA Mu'alimin,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Sangkrah,,,A1,False,,,,,,15.47252348121322,True
+n9787199267,n9787199267,SD N Sawahan 02,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Sangkrah,,,A1,False,,,,,,10.061439617858694,True
+w457994397,w457994397,SD 2 Sawahan,Pendidikan,,school,Surakarta,Pasar Kliwon,Sangkrah,,,A1,False,,,,,,0.23668311255922347,True
+n4529444626,n4529444626,sd demangan no.195,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Sangkrah,,,A1,False,,,,,,25.77405700648459,True
+w531933218,w531933218,MI Ahmad Maryam,Pendidikan,,school,Surakarta,Pasar Kliwon,Semanggi,,,A1,False,,,,,,5.212347543947478,True
+w531933220,w531933220,MI Ahmad Maryam,Pendidikan,,school,Surakarta,Pasar Kliwon,Semanggi,,,A1,False,,,,,,7.80701415844114,True
+n9787199273,n9787199273,Islamic Primary School Tjokroaminoto,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Sangkrah,,,A1,False,,,,,,7.734829749004582,True
+r8210769,r8210769,SMA Majlis Tafsir Al Qur'an Surakarta,Pendidikan,,school,Surakarta,Pasar Kliwon,Semanggi,,,A1,False,,,,,,28.725453801496496,True
+n9787199282,n9787199282,SD N Losari,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,A1,False,,,,,,22.166305772735374,True
+n9787199284,n9787199284,MI Ahmad Maryam Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,A1,False,,,,,,8.14774590261325,True
+w535111744,w535111744,MI Ahmad Maryam,Pendidikan,,school,Surakarta,Pasar Kliwon,Semanggi,,,A1,False,,,,,,9.34479773943595,True
+w1443187093,w1443187093,ASRAMA PUTRI 1 SMA MTA SURAKARTA,Pendidikan,,school,Surakarta,Pasar Kliwon,Semanggi,,,A1,False,,,,,,15.277399742771328,True
+n9787199298,n9787199298,Asrama Putera SMA MTA Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,A1,False,,,,,,24.44270088161644,True
+n11384878601,n11384878601,SMP Negeri 2 Selogiri,Pendidikan,SEKOLAH,school,Wonogiri,Selogiri,Pule,,,A1,False,,,,,,34.52488899395277,True
+n9787199295,n9787199295,SMA MTA Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,A1,False,,,,,,26.62280584636698,True
+n9787199296,n9787199296,Asrama Putri SMA MTA Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,A1,False,,,,,,18.75155468104048,True
+n10185639891,n10185639891,SD Negeri 2 Wonokarto,Pendidikan,SEKOLAH,school,Wonogiri,Wonogiri,Wonokarto,,,A1,False,,,,,,16.76510215837958,True
+n11384878602,n11384878602,SDN 1 Pule,Pendidikan,SEKOLAH,school,Wonogiri,Selogiri,Pule,,,A1,False,,,,,,21.20341147775917,True
+n11853267176,n11853267176,SMA Kristen Wonogiri,Pendidikan,SEKOLAH,school,Wonogiri,Wonogiri,Giripurwo,,,A1,False,,,,,,12.933589023302076,True
+w580001830,w580001830,SDN Bibis Kulon,Pendidikan,,school,Surakarta,Banjarsari,Gilingan,C00373,239.04493344096758,A1,True,C00373 - Tegalharjo,KANDIDAT,Tegalharjo,Jebres,Surakarta,20.539356946849047,True
+w580012223,w580012223,TPA Nurul Huda Nusukan,Pendidikan,,school,Surakarta,Banjarsari,Nusukan,,,A1,False,,,,,,6.897284649650496,True
+w274295920,w274295920,SMA Negeri 1 Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Gilingan,,,A1,False,,,,,,67.39918463851193,True
+n4052305106,n4052305106,SDN Tirtoyoso,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Gilingan,,,A1,False,,,,,,19.63775722495834,True
+n4052331293,n4052331293,SLB. B-Yayasan Rehabilitasi Tuna Rungu,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Gilingan,,,A1,False,,,,,,4.71750265366632,True
+w580020509,w580020509,SD Negeri Cemara Dua No.13 Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Gilingan,,,A1,False,,,,,,9.344066452464823,True
+n2059178825,n2059178825,SMA Negeri 1 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Gilingan,,,A1,False,,,,,,22.283579609915535,True
+n8756956801,n8756956801,SMA Negeri 2 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Gilingan,,,A1,False,,,,,,15.002369209026496,True
+n9783253678,n9783253678,SD N Cengklik,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A1,False,,,,,,41.62150860267661,True
+n4068234526,n4068234526,SDN Cindirejo,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Gilingan,,,A1,False,,,,,,21.34137695869255,True
+n4068234527,n4068234527,SDN Cindirejo,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Gilingan,,,A1,False,,,,,,22.399475438250906,True
+n9783253684,n9783253684,AT-UB Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A1,False,,,,,,15.048587561236259,True
+n9784408213,n9784408213,SD N Bibis Wetan,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Gilingan,C00373,262.5378307240464,A1,True,C00373 - Tegalharjo,KANDIDAT,Tegalharjo,Jebres,Surakarta,23.526599857435443,True
+n9783253681,n9783253681,SLB E Bina Putera,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A1,False,,,,,,6.002725490729746,True
+n9783253682,n9783253682,STMIK Adi Unggul Bhirawa,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A1,False,,,,,,16.788758870702125,True
+w274295570,w274295570,SMP Negeri 1 Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Manahan,,,A1,False,,,,,,38.9959728874881,True
+w579884810,w579884810,SDI Al Fattah,Pendidikan,,school,Surakarta,Banjarsari,Manahan,,,A1,False,,,,,,14.803843043598896,True
+w329891283,w329891283,SMP Pangudi Luhur Bintang Laut Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Keprabon,,,A1,False,,,,,,36.136172752856865,True
+n4498393189,n4498393189,MTA pusat,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Keprabon,,,A1,False,,,,,,34.21972482550262,True
+w1220662271,w1220662271,SMA Negeri 4 Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Manahan,,,A1,False,,,,,,17.829674751792673,True
+w1445807841,w1445807841,SDN Manahan Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Manahan,,,A1,False,,,,,,20.18974001941521,True
+w606867958,w606867958,SMK Negeri 2 Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Manahan,,,A1,False,,,,,,29.456788148971047,True
+w636440734,w636440734,SD Kristen Kalam Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Manahan,,,A1,False,,,,,,40.655231195331126,True
+n9789389248,n9789389248,SD N Purworejo No. 35 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Manahan,,,A1,False,,,,,,15.106457388733698,True
+n9789389251,n9789389251,SMP Al-Azhar Syifa Budi Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Manahan,,,A1,False,,,,,,10.216800796044474,True
+n9789278016,n9789278016,SD Kristen Manahan,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Manahan,,,A1,False,,,,,,25.445494498601143,True
+n9789389245,n9789389245,SMK N Tunas Harapan 02,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Manahan,,,A1,False,,,,,,40.24879121819364,True
+n9783077683,n9783077683,Nusukan Elementary School,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A1,False,,,,,,24.05585939197251,True
+n9783077684,n9783077684,"SD N 02 Prawit, Surakarta",Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A1,False,,,,,,24.73918959856832,True
+n9822012122,n9822012122,Focus Independent School Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Manahan,,,A1,False,,,,,,20.859893284045828,True
+n9783077672,n9783077672,SD N Praon No. 223,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A1,False,,,,,,7.678124799724247,True
+n9783077697,n9783077697,"SD N 03 Nusukan, Surakarta",Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A1,False,,,,,,23.967912973865293,True
+n9783077707,n9783077707,Sekolah Design Solo,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A1,False,,,,,,9.81836941032524,True
+n9783077690,n9783077690,"SD N Nusukan Barat, Surakarta",Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A1,False,,,,,,24.07216301438365,True
+n9783077695,n9783077695,SMK Kesehatan Mandala Bhakti Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A1,False,,,,,,12.321684432044002,True
+n9783253675,n9783253675,Collage of Economics Atma Bakti,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A1,False,,,,,,16.029926891293282,True
+n9783253676,n9783253676,SMA N 05 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A1,False,,,,,,44.780613300876524,True
+n9783077710,n9783077710,SD N 01 Nayu Barat,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A1,False,,,,,,25.476465194751967,True
+n9783077711,n9783077711,SD N 02 Nayu Barat,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A1,False,,,,,,32.84251645334881,True
+n9783253695,n9783253695,SD Kristen Setabelan 01 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A1,False,,,,,,30.928403528962974,True
+w412965390,w412965390,TK Kristen Kalam Kudus Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Setabelan,,,A1,False,,,,,,19.78417776595461,True
+n9783253679,n9783253679,SMA N 06 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A1,False,,,,,,20.00381560945937,True
+n9783253686,n9783253686,SLB C YSSD,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A1,False,,,,,,32.925879094013744,True
+w486934807,w486934807,Dinas Pendidikan Kota Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Setabelan,,,A1,False,,,,,,20.2862216682357,True
+w1219892662,w1219892662,SMP Negeri 4 Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Setabelan,,,A1,False,,,,,,32.00256780875892,True
+w486934802,w486934802,SD Lazuardi Kamila GIS,Pendidikan,,school,Surakarta,Banjarsari,Setabelan,,,A1,False,,,,,,33.30861630682919,True
+w486934805,w486934805,SMP Kristen 1 Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Setabelan,,,A1,False,,,,,,36.887656552350286,True
+n5922062385,n5922062385,SMP Negeri 8 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Jebres,Jebres,,,A1,False,,,,,,30.26008630540054,True
+w580004955,w580004955,SMA Widya Wacana Surakarta,Pendidikan,,school,Surakarta,Jebres,Purwodiningratan,,,A1,False,,,,,,17.668452683552406,True
+w1416534820,w1416534820,SMP Widya Wacana Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Setabelan,,,A1,False,,,,,,34.889605341716994,True
+w463564041,w463564041,SMA Negeri 3 Surakarta,Pendidikan,,school,Surakarta,Jebres,Purwodiningratan,,,A1,False,,,,,,26.831774040631036,True
+r6934768,r6934768,SD Negeri Gayam I,Pendidikan,,school,Sukoharjo,Sukoharjo,Gayam,,,A1,False,,,,,,16.367836336777863,True
+w1110663169,w1110663169,SMK Negeri 1 Sukoharjo,Pendidikan,,school,Sukoharjo,Bendosari,Jombor,C00212,279.57473079562766,A1,True,C00212 - Jombor,KANDIDAT,Jombor,Bendosari,Sukoharjo,36.19337598314608,True
+n8165065599,n8165065599,Sekolah CT ARSA Sukoharjo,Pendidikan,SEKOLAH,school,Sukoharjo,Bendosari,Sidorejo,H025,308.5669300339015,A1,True,SMA CT Arsa 2,EKSISTING,Jombor,Bendosari,Sukoharjo,10.331986243104373,True
+n12877104186,n12877104186,SDN Kwarasan 03,Pendidikan,SEKOLAH,school,Sukoharjo,Grogol,Kwarasan,,,A1,False,,,,,,22.16186156106165,True
+w1110661177,w1110661177,SMP Negeri 3 Sukoharjo,Pendidikan,,school,Sukoharjo,Sukoharjo,Gayam,,,A1,False,,,,,,38.27703434782509,True
+w264254064,w264254064,SDN Nguter 03,Pendidikan,,school,Sukoharjo,Nguter,Nguter,,,A1,False,,,,,,20.019887343878718,True
+w427936896,w427936896,SMP Negeri 1 Nguter,Pendidikan,,school,Sukoharjo,Nguter,Nguter,C00126,233.99836071009187,A1,True,C00126 - Nguter,KANDIDAT,Nguter,Nguter,Sukoharjo,30.408819091951457,True
+n4599702149,n4599702149,Tarakanita School,Pendidikan,SEKOLAH,school,Sukoharjo,Grogol,Madegondo,,,A1,False,,,,,,41.76336548828573,True
+w1201026208,w1201026208,MI At Taqwa Nguter,Pendidikan,,school,Sukoharjo,Nguter,Nguter,C00126,353.19961024067646,A1,True,C00126 - Nguter,KANDIDAT,Nguter,Nguter,Sukoharjo,21.034103002393866,True
+w427936897,w427936897,SD Negeri Nguter 2,Pendidikan,,school,Sukoharjo,Nguter,Nguter,C00126,177.8759545238051,A1,True,C00126 - Nguter,KANDIDAT,Nguter,Nguter,Sukoharjo,31.786585817704566,True
+w427937270,w427937270,SD Negeri Nguter I,Pendidikan,,school,Sukoharjo,Nguter,Nguter,C00126,225.02667802764606,A1,True,C00126 - Nguter,KANDIDAT,Nguter,Nguter,Sukoharjo,35.68387242313446,True
+w470891884,w470891884,SMK Muhammadiyah 1 Sukoharjo,Pendidikan,,school,Sukoharjo,Sukoharjo,Jetis,,,A1,False,,,,,,21.49743955529394,True
+w708213817,w708213817,SMP Negeri 7 Sukoharjo,Pendidikan,,school,Sukoharjo,Sukoharjo,Bulakrejo,,,A1,False,,,,,,14.900055809039674,True
+r6934812,r6934812,SMK Bina Patria 1 Sukoharjo,Pendidikan,,school,Sukoharjo,Sukoharjo,Joho,,,A1,False,,,,,,49.837670201487384,True
+r6930777,r6930777,SMP Negeri 1 Sukoharjo,Pendidikan,,school,Sukoharjo,Sukoharjo,Jetis,,,A1,False,,,,,,53.74007268238179,True
+r6930778,r6930778,SMP Negeri 2 Sukoharjo,Pendidikan,,school,Sukoharjo,Sukoharjo,Jetis,,,A1,False,,,,,,49.81857760075025,True
+r6930776,r6930776,SMA Negeri 1 Sukoharjo,Pendidikan,,school,Sukoharjo,Sukoharjo,Jetis,,,A1,False,,,,,,54.19564571270676,True
+w470500770,w470500770,Gedung Baru,Belum diklasifikasi,,,Sukoharjo,Sukoharjo,Jetis,,,A1,False,,,,,,95.32625341253436,True
+w470500793,w470500793,Masjid Darussalam SMAN 1 Sukoharjo,Belum diklasifikasi,,,Sukoharjo,Sukoharjo,Jetis,,,A1,False,,,,,,13.159484790610575,True
+w1109895073,w1109895073,RS PKU Muhammadiyah Selogiri,Kesehatan,,hospital,Wonogiri,Selogiri,Nambangan,,,A1,False,,,,,,41.07123638359399,True
+w535045567,w535045567,Posyandu Melati Joyosuran,Kesehatan,,clinic,Surakarta,Pasar Kliwon,Joyosuran,,,A1,False,,,,,,7.599477823759857,True
+n9787199287,n9787199287,Rumah Sakit PKU Muhammadiyah,Kesehatan,RS,hospital,Surakarta,Pasar Kliwon,Semanggi,,,A1,False,,,,,,18.125036476417627,True
+w1110656488,w1110656488,RS PKU Muhammadiyah Wonogiri,Kesehatan,,hospital,Wonogiri,Wonogiri,Giripurwo,,,A1,False,,,,,,29.871665485214837,True
+w1046406486,w1046406486,Joyo Alkes,Kesehatan,,hospital,Sukoharjo,Bendosari,Toriyo,,,A1,False,,,,,,13.047080228418107,True
+n4707633089,n4707633089,Kustati,Kesehatan,RS,hospital,Surakarta,Pasar Kliwon,Pasar Kliwon,C00334,366.6513431643719,A1,True,C00334 - Pasar Kliwon,KANDIDAT,Pasar Kliwon,Pasar Kliwon,Surakarta,17.135184065021484,True
+w255401738,w255401738,RS Marga Husada Wonogiri,Kesehatan,,hospital,Wonogiri,Selogiri,Kaliancar,,,A1,False,,,,,,38.306954114509516,True
+w255401747,w255401747,RSUD dr. Soediran Mangun Sumarso Wonogiri,Kesehatan,,hospital,Wonogiri,Wonogiri,Giriwono,C00024,264.24319688365034,A1,True,C00024 - Giriwono,KANDIDAT,Giriwono,Wonogiri,Wonogiri,70.95467677788925,True
+n11853267185,n11853267185,RS PKU Muhammadiyah Wonogiri,Kesehatan,RS,hospital,Wonogiri,Wonogiri,Giripurwo,,,A1,False,,,,,,26.58362519505356,True
+w1455742112,w1455742112,RSU Indriati Solo Baru,Kesehatan,,hospital,Sukoharjo,Grogol,Langenharjo,,,A1,False,,,,,,30.698105263529243,True
+r6934767,r6934767,Kompleks RSUD DKR Sukoharjo,Kesehatan,,hospital,Sukoharjo,Sukoharjo,Gayam,,,A1,False,,,,,,10.905447579457782,True
+n4052305104,n4052305104,Posyandu Permata Bunda,Kesehatan,KLINIK,clinic,Surakarta,Banjarsari,Manahan,,,A1,False,,,,,,11.65688149320647,True
+n9784408212,n9784408212,PUSKESMAS Gilingan,Kesehatan,KLINIK,clinic,Surakarta,Banjarsari,Gilingan,C00373,299.70092259270064,A1,True,C00373 - Tegalharjo,KANDIDAT,Tegalharjo,Jebres,Surakarta,24.20996871706116,True
+n4052331290,n4052331290,Rumah Sakit Brayat Minulya,Kesehatan,RS,hospital,Surakarta,Banjarsari,Manahan,,,A1,False,,,,,,41.79509033078226,True
+n4052331291,n4052331291,Rumah Sakit Brayat Minulya,Kesehatan,RS,hospital,Surakarta,Banjarsari,Manahan,,,A1,False,,,,,,32.172989841124135,True
+n2714591723,n2714591723,AFIYAH INSANI - IBU HARTINI,Kesehatan,RS,hospital,Sukoharjo,Nguter,Nguter,,,A1,False,,,,,,3.625688004595579,True
+n7469450808,n7469450808,Royal Baby Spa,Kesehatan,RS,hospital,Sukoharjo,Sukoharjo,Joho,,,A1,False,,,,,,7.887524536550637,True
+n8165172408,n8165172408,Rumah Sakit Nirmala Suri,Kesehatan,RS,hospital,Sukoharjo,Bendosari,Sidorejo,,,A1,False,,,,,,42.282497568230305,True
+w1155620714,w1155620714,She Jum,Kesehatan,,clinic,Surakarta,Banjarsari,Manahan,,,A1,False,,,,,,8.052702368720636,True
+n9789389250,n9789389250,Klinik Tanihara,Kesehatan,KLINIK,clinic,Surakarta,Banjarsari,Manahan,,,A1,False,,,,,,9.733899538422595,True
+n9822011343,n9822011343,Puskesmas Manahan,Kesehatan,RS,hospital,Surakarta,Banjarsari,Manahan,,,A1,False,,,,,,17.506760724059916,True
+n9783077676,n9783077676,PUSKESMAS Pembantu Minapadi,Kesehatan,KLINIK,clinic,Surakarta,Banjarsari,Nusukan,,,A1,False,,,,,,16.27186897287535,True
+n9783077687,n9783077687,UPT PUSKESMAS Nusukan,Kesehatan,KLINIK,clinic,Surakarta,Banjarsari,Nusukan,,,A1,False,,,,,,19.863729920624973,True
+n9783077693,n9783077693,Klinik Sriwijaya,Kesehatan,KLINIK,clinic,Surakarta,Banjarsari,Nusukan,,,A1,False,,,,,,12.334975810791061,True
+n9783253674,n9783253674,PUSKESMAS Pembantu Cengklik,Kesehatan,KLINIK,clinic,Surakarta,Banjarsari,Nusukan,,,A1,False,,,,,,8.642736285790155,True
+r8209601,r8209601,Puskesmas Setabelan,Kesehatan,,clinic,Surakarta,Banjarsari,Setabelan,,,A1,False,,,,,,17.498347598720468,True
+n4134668843,n4134668843,Nakamura Holistic Therapy,Kesehatan,KLINIK,clinic,Surakarta,Banjarsari,Setabelan,,,A1,False,,,,,,11.764057720244091,True
+w536320225,w536320225,Swd,Kesehatan,,clinic,Surakarta,Jebres,Jebres,,,A1,False,,,,,,9.34272520335618,True
+w670874994,w670874994,Puskesmas Ngoresan,Kesehatan,,clinic,Surakarta,Jebres,Jebres,,,A1,False,,,,,,13.05883047718167,True
+n9784408221,n9784408221,PUSKESMAS Pembantu Kandang Sapi,Kesehatan,KLINIK,clinic,Surakarta,Jebres,Jebres,,,A1,False,,,,,,14.929886137770918,True
+n9784586732,n9784586732,Klinik Pratama Aisyiyah,Kesehatan,KLINIK,clinic,Surakarta,Jebres,Jebres,,,A1,False,,,,,,20.021249727435038,True
+n9823965410,n9823965410,Dr Norma Aesthetic Clinic,Kesehatan,KLINIK,clinic,Surakarta,Jebres,Purwodiningratan,C00364,333.27530125641397,A1,True,C00364 - Purwodiningratan,KANDIDAT,Purwodiningratan,Jebres,Surakarta,5.881244531419165,True
+n9837940810,n9837940810,Bidan Selfi Rawung SKM Jebres,Kesehatan,KLINIK,clinic,Surakarta,Jebres,Jebres,,,A1,False,,,,,,4.930351311376889,True
+n9837927182,n9837927182,Rumah Bersalin Bunda,Kesehatan,RS,hospital,Surakarta,Jebres,Tegalharjo,C00364,192.4077451397497,A1,True,C00364 - Purwodiningratan,KANDIDAT,Purwodiningratan,Jebres,Surakarta,5.928125861552093,True
+n4123315104,n4123315104,Klinik Tusuk Jarum,Kesehatan,KLINIK,clinic,Surakarta,Jebres,Sudiroprajan,C00345,280.91570301395075,A1,True,C00345 - Kedung Lumbu,KANDIDAT,Kedung Lumbu,Pasar Kliwon,Surakarta,7.383132898213138,True
+w535243348,w535243348,Vita Min,Kesehatan,,clinic,Surakarta,Pasar Kliwon,Baluwarti,,,A1,False,,,,,,9.557983544489442,True
+n8165065598,n8165065598,BPN Sukoharjo,Perkantoran,KANTOR,,Sukoharjo,Bendosari,Sidorejo,H025,119.0007825275547,A1,True,SMA CT Arsa 2,EKSISTING,Jombor,Bendosari,Sukoharjo,18.20755383585613,True
+n9857371424,n9857371424,Unit Layanan Paspor Kantor Imigrasi Surakarta,Perkantoran,KANTOR,,Sukoharjo,Grogol,Madegondo,C00300,266.9240487220261,A1,True,C00300 - Madegondo,KANDIDAT,Madegondo,Grogol,Sukoharjo,14.8501180059087,True
+n11101742406,n11101742406,Kantor Pelayanan Pajak Pratama Sukoharjo,Perkantoran,KANTOR,,Sukoharjo,Sukoharjo,Sukoharjo,,,A1,False,,,,,,23.55083527544859,True
+n11101767505,n11101767505,SAMSAT Sukoharjo,Perkantoran,KANTOR,,Sukoharjo,Sukoharjo,Sukoharjo,,,A1,False,,,,,,20.243231718106244,True
+n5362507121,n5362507121,DPUPR Sukoharjo,Perkantoran,KANTOR,,Sukoharjo,Sukoharjo,Joho,,,A1,False,,,,,,36.53819121930213,True
+n4052305100,n4052305100,PDAM,Perkantoran,KANTOR,,Surakarta,Banjarsari,Gilingan,,,A1,False,,,,,,8.925614604742613,True
+n4739270331,n4739270331,balai desa kelurahan joho,Perkantoran,KANTOR,,Sukoharjo,Sukoharjo,Joho,,,A1,False,,,,,,12.376061805119274,True
+n9838032924,n9838032924,Badan Penerus Pembudayaan Kejuangan Kota Surakarta,Perkantoran,KANTOR,,Surakarta,Pasar Kliwon,Kedung Lumbu,C00342,170.61307970482798,A1,True,C00342 - Kedung Lumbu,KANDIDAT,Kedung Lumbu,Pasar Kliwon,Surakarta,30.675523884588628,True
+n4545198090,n4545198090,Dinas Tenaga Kerja dan Transmigrasi Kabupaten Wonogiri,Perkantoran,KANTOR,,Wonogiri,Wonogiri,Giripurwo,,,A1,False,,,,,,12.845424263200039,True
+n4529446277,n4529446277,kelurahan sangkrah,Perkantoran,KANTOR,,Surakarta,Pasar Kliwon,Sangkrah,,,A1,False,,,,,,10.471569165467834,True
+n9837684467,n9837684467,BBRSBD Prof Dr Soeharso,Perkantoran,KANTOR,,Surakarta,Jebres,Jebres,,,A1,False,,,,,,6.581299882928551,True
+n9784408203,n9784408203,Pasar Gilingan,Pasar,PASAR,marketplace,Surakarta,Banjarsari,Gilingan,C00389,297.736144639574,A1,True,C00389 - Gilingan,KANDIDAT,Gilingan,Banjarsari,Surakarta,15.46364621739286,True
+n12842269973,n12842269973,Pasar Triwindu,Pasar,PASAR,marketplace,Surakarta,Banjarsari,Keprabon,,,A1,False,,,,,,20.140121194360876,True
+w427941215,w427941215,Pasar Nguter,Pasar,,marketplace,Sukoharjo,Nguter,Nguter,C00119,209.1199457443292,A1,True,C00119 - Nguter,KANDIDAT,Nguter,Nguter,Sukoharjo,23.114161611063324,True
+w401545314,w401545314,Pasar Ir. Soekarno Sukoharjo,Pasar,,marketplace,Sukoharjo,Sukoharjo,Sukoharjo,,,A1,False,,,,,,46.204186113504534,True
+n9787199278,n9787199278,Pasar Sampangan,Pasar,PASAR,marketplace,Surakarta,Pasar Kliwon,Semanggi,,,A1,False,,,,,,13.106913471598759,True
+n3319006678,n3319006678,Ps. Gemblegan,Pasar,PASAR,marketplace,Surakarta,Serengan,Danukusuman,,,A1,False,,,,,,39.232780189340914,True
+n3472766134,n3472766134,Pasar Cinderamata,Pasar,PASAR,marketplace,Surakarta,Pasar Kliwon,Kauman,C00350,331.013920832843,A1,True,C00350 - Kedung Lumbu,KANDIDAT,Kedung Lumbu,Pasar Kliwon,Surakarta,4.997293795184587,True
+n9787216126,n9787216126,Pasar Kliwon Surakarta,Pasar,PASAR,marketplace,Surakarta,Pasar Kliwon,Kedung Lumbu,C00340,62.01696695254046,A1,True,C00340 - Kedung Lumbu,KANDIDAT,Kedung Lumbu,Pasar Kliwon,Surakarta,19.050227173027796,True
+n9784408216,n9784408216,SMP Muhammadiyah 07 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Jebres,Jebres,,,A1,False,,,,,,17.821238657805406,True
+n9784408217,n9784408217,SD Muhammadiyah 04,Pendidikan,SEKOLAH,school,Surakarta,Jebres,Jebres,,,A2,False,,,,,,27.279071731340377,True
+w1515257755,w1515257755,SD Negeri Gulon,Pendidikan,,school,Surakarta,Jebres,Jebres,,,A2,False,,,,,,26.814650727351257,True
+n5922062386,n5922062386,SD Negeri Petoran,Pendidikan,SEKOLAH,school,Surakarta,Jebres,Jebres,,,A2,False,,,,,,9.274795230184129,True
+n9821467979,n9821467979,SMP - SMA Warga Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Jebres,Tegalharjo,C00370,301.6616064108895,A2,True,C00370 - Tegalharjo,KANDIDAT,Tegalharjo,Jebres,Surakarta,20.826816148524614,True
+w345950975,w345950975,SMK Kasatriyan Kraton Surakarta,Pendidikan,,school,Surakarta,Pasar Kliwon,Baluwarti,,,A2,False,,,,,,18.703487565970892,True
+w580013822,w580013822,SMKN 8 Surakarta,Pendidikan,,school,Surakarta,Jebres,Kepatihan Wetan,C00362,309.5769823511505,A2,True,C00362 - Kepatihan Wetan,KANDIDAT,Kepatihan Wetan,Jebres,Surakarta,17.32635660095654,True
+n7457621653,n7457621653,SD Warga,Pendidikan,SEKOLAH,school,Surakarta,Jebres,Sudiroprajan,,,A2,False,,,,,,13.958508372974993,True
+w535209551,w535209551,SMP Kalam Kudus Surakarta,Pendidikan,,school,Surakarta,Pasar Kliwon,Gajahan,,,A2,False,,,,,,25.688263620466422,True
+w536464034,w536464034,SD Muhammadiyah 7 Joyosuran Surakarta,Pendidikan,,school,Surakarta,Pasar Kliwon,Joyosuran,C00323,339.4751485343914,A2,True,C00323 - Danukusuman,KANDIDAT,Danukusuman,Serengan,Surakarta,8.325000429900358,True
+w580026327,w580026327,Pusdiktop TNI AD Baluwarti Surakarta,Pendidikan,,school,Surakarta,Pasar Kliwon,Baluwarti,,,A2,False,,,,,,18.768080329513825,True
+w554232323,w554232323,SD Marsudirini Surakarta,Pendidikan,,school,Surakarta,Pasar Kliwon,Kampung Baru,,,A2,False,,,,,,37.33594861963654,True
+w648353764,w648353764,SMP Kanisius 1 Surakarta,Pendidikan,,school,Surakarta,Pasar Kliwon,Kampung Baru,,,A2,False,,,,,,26.07914501809659,True
+w554232316,w554232316,Taman Kanak - Kanak Marsudirini Surakarta,Pendidikan,,school,Surakarta,Pasar Kliwon,Kampung Baru,,,A2,False,,,,,,29.187760283250178,True
+w554232319,w554232319,SD Pangudi Luhur Surakarta,Pendidikan,,school,Surakarta,Pasar Kliwon,Kampung Baru,,,A2,False,,,,,,22.47085460446588,True
+n4140276666,n4140276666,smk 1 surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Kedung Lumbu,,,A2,False,,,,,,26.464095977853102,True
+n4140276667,n4140276667,smp n 11 surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Kedung Lumbu,,,A2,False,,,,,,29.351712287802904,True
+w665219167,w665219167,SMP Muhammadiyah 1 Surakarta,Pendidikan,,school,Surakarta,Pasar Kliwon,Kampung Baru,C00351,207.7371289301243,A2,True,C00351 - Kedung Lumbu,KANDIDAT,Kedung Lumbu,Pasar Kliwon,Surakarta,24.538430559449168,True
+w671002922,w671002922,SMA,Pendidikan,,school,Surakarta,Pasar Kliwon,Sangkrah,,,A2,False,,,,,,35.92390946942025,True
+n9787216122,n9787216122,SD N Pasarkliwon 01,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Kedung Lumbu,C00340,74.46617786126586,A2,True,C00340 - Kedung Lumbu,KANDIDAT,Kedung Lumbu,Pasar Kliwon,Surakarta,8.17115634205468,True
+n9787216123,n9787216123,SMP Al-Irsyad,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Kedung Lumbu,C00340,157.2937349749642,A2,True,C00340 - Kedung Lumbu,KANDIDAT,Kedung Lumbu,Pasar Kliwon,Surakarta,12.84204228421618,True
+n4231199098,n4231199098,SD Dadapsari,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Kedung Lumbu,,,A2,False,,,,,,11.173421356346385,True
+n4231199100,n4231199100,Sekolah Luar Biasa Harmony,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Sangkrah,,,A2,False,,,,,,4.450639386724395,True
+n9787199303,n9787199303,Asrama Putri 03 SMA MTA Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,A2,False,,,,,,9.277550605156716,True
+n9787199305,n9787199305,SMA Muhammadiyah 23 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,A2,False,,,,,,10.02035430208062,True
+n9787199289,n9787199289,SD N Wiropaten 02,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,A2,False,,,,,,21.311429598653543,True
+n9787199301,n9787199301,SD IT MTA Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,A2,False,,,,,,7.824048388402409,True
+n9787199313,n9787199313,SMP 06 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,A2,False,,,,,,12.891226011517016,True
+n9787199314,n9787199314,SKB Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,A2,False,,,,,,15.170059254565476,True
+n9787199306,n9787199306,SD N Kanisius Semanggi 02,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,A2,False,,,,,,20.844019729823305,True
+n9787199308,n9787199308,SD Al-Islam 06 Al-Fajar,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,A2,False,,,,,,15.04321382904504,True
+w410986216,w410986216,MA mu'allimin-Muhammadiyah,Pendidikan,,school,Surakarta,Pasar Kliwon,Sangkrah,,,A2,False,,,,,,14.967362665033153,True
+w457121809,w457121809,SD Demangan,Pendidikan,,school,Surakarta,Pasar Kliwon,Sangkrah,,,A2,False,,,,,,27.510826012458995,True
+n9787199315,n9787199315,SMA Islam Diponegoro,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Pasar Kliwon,C00334,288.5045108104048,A2,True,C00334 - Pasar Kliwon,KANDIDAT,Pasar Kliwon,Pasar Kliwon,Surakarta,12.18534661743599,True
+n9787199316,n9787199316,SD N Gurawan 65 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,C00334,365.5753150329664,A2,True,C00334 - Pasar Kliwon,KANDIDAT,Pasar Kliwon,Pasar Kliwon,Surakarta,20.70532026360614,True
+n4533166989,n4533166989,MA Mu'alimin,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Sangkrah,,,A2,False,,,,,,15.47252348121322,True
+n9787199267,n9787199267,SD N Sawahan 02,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Sangkrah,,,A2,False,,,,,,10.061439617858694,True
+w457994397,w457994397,SD 2 Sawahan,Pendidikan,,school,Surakarta,Pasar Kliwon,Sangkrah,,,A2,False,,,,,,0.23668311255922347,True
+n4529444626,n4529444626,sd demangan no.195,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Sangkrah,,,A2,False,,,,,,25.77405700648459,True
+w531933218,w531933218,MI Ahmad Maryam,Pendidikan,,school,Surakarta,Pasar Kliwon,Semanggi,,,A2,False,,,,,,5.212347543947478,True
+w531933220,w531933220,MI Ahmad Maryam,Pendidikan,,school,Surakarta,Pasar Kliwon,Semanggi,,,A2,False,,,,,,7.80701415844114,True
+n9787199273,n9787199273,Islamic Primary School Tjokroaminoto,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Sangkrah,,,A2,False,,,,,,7.734829749004582,True
+r8210769,r8210769,SMA Majlis Tafsir Al Qur'an Surakarta,Pendidikan,,school,Surakarta,Pasar Kliwon,Semanggi,,,A2,False,,,,,,28.725453801496496,True
+n9787199282,n9787199282,SD N Losari,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,A2,False,,,,,,22.166305772735374,True
+n9787199284,n9787199284,MI Ahmad Maryam Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,A2,False,,,,,,8.14774590261325,True
+w535111744,w535111744,MI Ahmad Maryam,Pendidikan,,school,Surakarta,Pasar Kliwon,Semanggi,,,A2,False,,,,,,9.34479773943595,True
+w1443187093,w1443187093,ASRAMA PUTRI 1 SMA MTA SURAKARTA,Pendidikan,,school,Surakarta,Pasar Kliwon,Semanggi,,,A2,False,,,,,,15.277399742771328,True
+n9787199298,n9787199298,Asrama Putera SMA MTA Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,A2,False,,,,,,24.44270088161644,True
+n11384878601,n11384878601,SMP Negeri 2 Selogiri,Pendidikan,SEKOLAH,school,Wonogiri,Selogiri,Pule,,,A2,False,,,,,,34.52488899395277,True
+n9787199295,n9787199295,SMA MTA Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,A2,False,,,,,,26.62280584636698,True
+n9787199296,n9787199296,Asrama Putri SMA MTA Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Pasar Kliwon,Semanggi,,,A2,False,,,,,,18.75155468104048,True
+n10185639891,n10185639891,SD Negeri 2 Wonokarto,Pendidikan,SEKOLAH,school,Wonogiri,Wonogiri,Wonokarto,,,A2,False,,,,,,16.76510215837958,True
+n11384878602,n11384878602,SDN 1 Pule,Pendidikan,SEKOLAH,school,Wonogiri,Selogiri,Pule,,,A2,False,,,,,,21.20341147775917,True
+n11853267176,n11853267176,SMA Kristen Wonogiri,Pendidikan,SEKOLAH,school,Wonogiri,Wonogiri,Giripurwo,,,A2,False,,,,,,12.933589023302076,True
+w580001830,w580001830,SDN Bibis Kulon,Pendidikan,,school,Surakarta,Banjarsari,Gilingan,C00374,139.71470261977532,A2,True,C00374 - Gilingan,KANDIDAT,Gilingan,Banjarsari,Surakarta,20.539356946849047,True
+w580012223,w580012223,TPA Nurul Huda Nusukan,Pendidikan,,school,Surakarta,Banjarsari,Nusukan,,,A2,False,,,,,,6.897284649650496,True
+w274295920,w274295920,SMA Negeri 1 Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Gilingan,,,A2,False,,,,,,67.39918463851193,True
+n4052305106,n4052305106,SDN Tirtoyoso,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Gilingan,,,A2,False,,,,,,19.63775722495834,True
+n4052331293,n4052331293,SLB. B-Yayasan Rehabilitasi Tuna Rungu,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Gilingan,,,A2,False,,,,,,4.71750265366632,True
+w580020509,w580020509,SD Negeri Cemara Dua No.13 Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Gilingan,,,A2,False,,,,,,9.344066452464823,True
+n2059178825,n2059178825,SMA Negeri 1 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Gilingan,,,A2,False,,,,,,22.283579609915535,True
+n8756956801,n8756956801,SMA Negeri 2 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Gilingan,,,A2,False,,,,,,15.002369209026496,True
+n9783253678,n9783253678,SD N Cengklik,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A2,False,,,,,,41.62150860267661,True
+n4068234526,n4068234526,SDN Cindirejo,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Gilingan,,,A2,False,,,,,,21.34137695869255,True
+n4068234527,n4068234527,SDN Cindirejo,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Gilingan,,,A2,False,,,,,,22.399475438250906,True
+n9783253684,n9783253684,AT-UB Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A2,False,,,,,,15.048587561236259,True
+n9784408213,n9784408213,SD N Bibis Wetan,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Gilingan,C00374,258.54135272332053,A2,True,C00374 - Gilingan,KANDIDAT,Gilingan,Banjarsari,Surakarta,23.526599857435443,True
+n9783253681,n9783253681,SLB E Bina Putera,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A2,False,,,,,,6.002725490729746,True
+n9783253682,n9783253682,STMIK Adi Unggul Bhirawa,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A2,False,,,,,,16.788758870702125,True
+w274295570,w274295570,SMP Negeri 1 Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Manahan,,,A2,False,,,,,,38.9959728874881,True
+w579884810,w579884810,SDI Al Fattah,Pendidikan,,school,Surakarta,Banjarsari,Manahan,,,A2,False,,,,,,14.803843043598896,True
+w329891283,w329891283,SMP Pangudi Luhur Bintang Laut Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Keprabon,,,A2,False,,,,,,36.136172752856865,True
+n4498393189,n4498393189,MTA pusat,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Keprabon,,,A2,False,,,,,,34.21972482550262,True
+w1220662271,w1220662271,SMA Negeri 4 Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Manahan,,,A2,False,,,,,,17.829674751792673,True
+w1445807841,w1445807841,SDN Manahan Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Manahan,,,A2,False,,,,,,20.18974001941521,True
+w606867958,w606867958,SMK Negeri 2 Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Manahan,,,A2,False,,,,,,29.456788148971047,True
+w636440734,w636440734,SD Kristen Kalam Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Manahan,,,A2,False,,,,,,40.655231195331126,True
+n9789389248,n9789389248,SD N Purworejo No. 35 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Manahan,,,A2,False,,,,,,15.106457388733698,True
+n9789389251,n9789389251,SMP Al-Azhar Syifa Budi Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Manahan,,,A2,False,,,,,,10.216800796044474,True
+n9789278016,n9789278016,SD Kristen Manahan,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Manahan,,,A2,False,,,,,,25.445494498601143,True
+n9789389245,n9789389245,SMK N Tunas Harapan 02,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Manahan,,,A2,False,,,,,,40.24879121819364,True
+n9783077683,n9783077683,Nusukan Elementary School,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A2,False,,,,,,24.05585939197251,True
+n9783077684,n9783077684,"SD N 02 Prawit, Surakarta",Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A2,False,,,,,,24.73918959856832,True
+n9822012122,n9822012122,Focus Independent School Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Manahan,,,A2,False,,,,,,20.859893284045828,True
+n9783077672,n9783077672,SD N Praon No. 223,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A2,False,,,,,,7.678124799724247,True
+n9783077697,n9783077697,"SD N 03 Nusukan, Surakarta",Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A2,False,,,,,,23.967912973865293,True
+n9783077707,n9783077707,Sekolah Design Solo,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A2,False,,,,,,9.81836941032524,True
+n9783077690,n9783077690,"SD N Nusukan Barat, Surakarta",Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A2,False,,,,,,24.07216301438365,True
+n9783077695,n9783077695,SMK Kesehatan Mandala Bhakti Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A2,False,,,,,,12.321684432044002,True
+n9783253675,n9783253675,Collage of Economics Atma Bakti,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A2,False,,,,,,16.029926891293282,True
+n9783253676,n9783253676,SMA N 05 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A2,False,,,,,,44.780613300876524,True
+n9783077710,n9783077710,SD N 01 Nayu Barat,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A2,False,,,,,,25.476465194751967,True
+n9783077711,n9783077711,SD N 02 Nayu Barat,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A2,False,,,,,,32.84251645334881,True
+n9783253695,n9783253695,SD Kristen Setabelan 01 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A2,False,,,,,,30.928403528962974,True
+w412965390,w412965390,TK Kristen Kalam Kudus Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Setabelan,,,A2,False,,,,,,19.78417776595461,True
+n9783253679,n9783253679,SMA N 06 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A2,False,,,,,,20.00381560945937,True
+n9783253686,n9783253686,SLB C YSSD,Pendidikan,SEKOLAH,school,Surakarta,Banjarsari,Nusukan,,,A2,False,,,,,,32.925879094013744,True
+w486934807,w486934807,Dinas Pendidikan Kota Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Setabelan,,,A2,False,,,,,,20.2862216682357,True
+w1219892662,w1219892662,SMP Negeri 4 Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Setabelan,,,A2,False,,,,,,32.00256780875892,True
+w486934802,w486934802,SD Lazuardi Kamila GIS,Pendidikan,,school,Surakarta,Banjarsari,Setabelan,,,A2,False,,,,,,33.30861630682919,True
+w486934805,w486934805,SMP Kristen 1 Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Setabelan,,,A2,False,,,,,,36.887656552350286,True
+n5922062385,n5922062385,SMP Negeri 8 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Jebres,Jebres,,,A2,False,,,,,,30.26008630540054,True
+w580004955,w580004955,SMA Widya Wacana Surakarta,Pendidikan,,school,Surakarta,Jebres,Purwodiningratan,,,A2,False,,,,,,17.668452683552406,True
+w1416534820,w1416534820,SMP Widya Wacana Surakarta,Pendidikan,,school,Surakarta,Banjarsari,Setabelan,,,A2,False,,,,,,34.889605341716994,True
+w463564041,w463564041,SMA Negeri 3 Surakarta,Pendidikan,,school,Surakarta,Jebres,Purwodiningratan,,,A2,False,,,,,,26.831774040631036,True
+r6934768,r6934768,SD Negeri Gayam I,Pendidikan,,school,Sukoharjo,Sukoharjo,Gayam,,,A2,False,,,,,,16.367836336777863,True
+w1110663169,w1110663169,SMK Negeri 1 Sukoharjo,Pendidikan,,school,Sukoharjo,Bendosari,Jombor,C00212,279.57473079562766,A2,True,C00212 - Jombor,KANDIDAT,Jombor,Bendosari,Sukoharjo,36.19337598314608,True
+n8165065599,n8165065599,Sekolah CT ARSA Sukoharjo,Pendidikan,SEKOLAH,school,Sukoharjo,Bendosari,Sidorejo,C00228,315.3975596473756,A2,True,C00228 - Sidorejo,KANDIDAT,Sidorejo,Bendosari,Sukoharjo,10.331986243104373,True
+n12877104186,n12877104186,SDN Kwarasan 03,Pendidikan,SEKOLAH,school,Sukoharjo,Grogol,Kwarasan,,,A2,False,,,,,,22.16186156106165,True
+w1110661177,w1110661177,SMP Negeri 3 Sukoharjo,Pendidikan,,school,Sukoharjo,Sukoharjo,Gayam,,,A2,False,,,,,,38.27703434782509,True
+w264254064,w264254064,SDN Nguter 03,Pendidikan,,school,Sukoharjo,Nguter,Nguter,,,A2,False,,,,,,20.019887343878718,True
+w427936896,w427936896,SMP Negeri 1 Nguter,Pendidikan,,school,Sukoharjo,Nguter,Nguter,C00130,397.5342101673341,A2,True,C00130 - Nguter,KANDIDAT,Nguter,Nguter,Sukoharjo,30.408819091951457,True
+n4599702149,n4599702149,Tarakanita School,Pendidikan,SEKOLAH,school,Sukoharjo,Grogol,Madegondo,,,A2,False,,,,,,41.76336548828573,True
+w1201026208,w1201026208,MI At Taqwa Nguter,Pendidikan,,school,Sukoharjo,Nguter,Nguter,C00123,381.2876631804177,A2,True,C00123 - Nguter,KANDIDAT,Nguter,Nguter,Sukoharjo,21.034103002393866,True
+w427936897,w427936897,SD Negeri Nguter 2,Pendidikan,,school,Sukoharjo,Nguter,Nguter,C00130,298.3853307290361,A2,True,C00130 - Nguter,KANDIDAT,Nguter,Nguter,Sukoharjo,31.786585817704566,True
+w427937270,w427937270,SD Negeri Nguter I,Pendidikan,,school,Sukoharjo,Nguter,Nguter,C00123,175.5194659509114,A2,True,C00123 - Nguter,KANDIDAT,Nguter,Nguter,Sukoharjo,35.68387242313446,True
+w470891884,w470891884,SMK Muhammadiyah 1 Sukoharjo,Pendidikan,,school,Sukoharjo,Sukoharjo,Jetis,,,A2,False,,,,,,21.49743955529394,True
+w708213817,w708213817,SMP Negeri 7 Sukoharjo,Pendidikan,,school,Sukoharjo,Sukoharjo,Bulakrejo,,,A2,False,,,,,,14.900055809039674,True
+r6934812,r6934812,SMK Bina Patria 1 Sukoharjo,Pendidikan,,school,Sukoharjo,Sukoharjo,Joho,,,A2,False,,,,,,49.837670201487384,True
+r6930777,r6930777,SMP Negeri 1 Sukoharjo,Pendidikan,,school,Sukoharjo,Sukoharjo,Jetis,,,A2,False,,,,,,53.74007268238179,True
+r6930778,r6930778,SMP Negeri 2 Sukoharjo,Pendidikan,,school,Sukoharjo,Sukoharjo,Jetis,,,A2,False,,,,,,49.81857760075025,True
+r6930776,r6930776,SMA Negeri 1 Sukoharjo,Pendidikan,,school,Sukoharjo,Sukoharjo,Jetis,,,A2,False,,,,,,54.19564571270676,True
+w470500770,w470500770,Gedung Baru,Belum diklasifikasi,,,Sukoharjo,Sukoharjo,Jetis,,,A2,False,,,,,,95.32625341253436,True
+w470500793,w470500793,Masjid Darussalam SMAN 1 Sukoharjo,Belum diklasifikasi,,,Sukoharjo,Sukoharjo,Jetis,,,A2,False,,,,,,13.159484790610575,True
+w1109895073,w1109895073,RS PKU Muhammadiyah Selogiri,Kesehatan,,hospital,Wonogiri,Selogiri,Nambangan,,,A2,False,,,,,,41.07123638359399,True
+w535045567,w535045567,Posyandu Melati Joyosuran,Kesehatan,,clinic,Surakarta,Pasar Kliwon,Joyosuran,,,A2,False,,,,,,7.599477823759857,True
+n9787199287,n9787199287,Rumah Sakit PKU Muhammadiyah,Kesehatan,RS,hospital,Surakarta,Pasar Kliwon,Semanggi,,,A2,False,,,,,,18.125036476417627,True
+w1110656488,w1110656488,RS PKU Muhammadiyah Wonogiri,Kesehatan,,hospital,Wonogiri,Wonogiri,Giripurwo,,,A2,False,,,,,,29.871665485214837,True
+w1046406486,w1046406486,Joyo Alkes,Kesehatan,,hospital,Sukoharjo,Bendosari,Toriyo,,,A2,False,,,,,,13.047080228418107,True
+n4707633089,n4707633089,Kustati,Kesehatan,RS,hospital,Surakarta,Pasar Kliwon,Pasar Kliwon,C00334,366.6513431643719,A2,True,C00334 - Pasar Kliwon,KANDIDAT,Pasar Kliwon,Pasar Kliwon,Surakarta,17.135184065021484,True
+w255401738,w255401738,RS Marga Husada Wonogiri,Kesehatan,,hospital,Wonogiri,Selogiri,Kaliancar,,,A2,False,,,,,,38.306954114509516,True
+w255401747,w255401747,RSUD dr. Soediran Mangun Sumarso Wonogiri,Kesehatan,,hospital,Wonogiri,Wonogiri,Giriwono,C00025,367.48684868359976,A2,True,C00025 - Giriwono,KANDIDAT,Giriwono,Wonogiri,Wonogiri,70.95467677788925,True
+n11853267185,n11853267185,RS PKU Muhammadiyah Wonogiri,Kesehatan,RS,hospital,Wonogiri,Wonogiri,Giripurwo,,,A2,False,,,,,,26.58362519505356,True
+w1455742112,w1455742112,RSU Indriati Solo Baru,Kesehatan,,hospital,Sukoharjo,Grogol,Langenharjo,,,A2,False,,,,,,30.698105263529243,True
+r6934767,r6934767,Kompleks RSUD DKR Sukoharjo,Kesehatan,,hospital,Sukoharjo,Sukoharjo,Gayam,,,A2,False,,,,,,10.905447579457782,True
+n4052305104,n4052305104,Posyandu Permata Bunda,Kesehatan,KLINIK,clinic,Surakarta,Banjarsari,Manahan,,,A2,False,,,,,,11.65688149320647,True
+n9784408212,n9784408212,PUSKESMAS Gilingan,Kesehatan,KLINIK,clinic,Surakarta,Banjarsari,Gilingan,,,A2,False,,,,,,24.20996871706116,True
+n4052331290,n4052331290,Rumah Sakit Brayat Minulya,Kesehatan,RS,hospital,Surakarta,Banjarsari,Manahan,,,A2,False,,,,,,41.79509033078226,True
+n4052331291,n4052331291,Rumah Sakit Brayat Minulya,Kesehatan,RS,hospital,Surakarta,Banjarsari,Manahan,,,A2,False,,,,,,32.172989841124135,True
+n2714591723,n2714591723,AFIYAH INSANI - IBU HARTINI,Kesehatan,RS,hospital,Sukoharjo,Nguter,Nguter,,,A2,False,,,,,,3.625688004595579,True
+n7469450808,n7469450808,Royal Baby Spa,Kesehatan,RS,hospital,Sukoharjo,Sukoharjo,Joho,,,A2,False,,,,,,7.887524536550637,True
+n8165172408,n8165172408,Rumah Sakit Nirmala Suri,Kesehatan,RS,hospital,Sukoharjo,Bendosari,Sidorejo,,,A2,False,,,,,,42.282497568230305,True
+w1155620714,w1155620714,She Jum,Kesehatan,,clinic,Surakarta,Banjarsari,Manahan,,,A2,False,,,,,,8.052702368720636,True
+n9789389250,n9789389250,Klinik Tanihara,Kesehatan,KLINIK,clinic,Surakarta,Banjarsari,Manahan,,,A2,False,,,,,,9.733899538422595,True
+n9822011343,n9822011343,Puskesmas Manahan,Kesehatan,RS,hospital,Surakarta,Banjarsari,Manahan,,,A2,False,,,,,,17.506760724059916,True
+n9783077676,n9783077676,PUSKESMAS Pembantu Minapadi,Kesehatan,KLINIK,clinic,Surakarta,Banjarsari,Nusukan,,,A2,False,,,,,,16.27186897287535,True
+n9783077687,n9783077687,UPT PUSKESMAS Nusukan,Kesehatan,KLINIK,clinic,Surakarta,Banjarsari,Nusukan,,,A2,False,,,,,,19.863729920624973,True
+n9783077693,n9783077693,Klinik Sriwijaya,Kesehatan,KLINIK,clinic,Surakarta,Banjarsari,Nusukan,,,A2,False,,,,,,12.334975810791061,True
+n9783253674,n9783253674,PUSKESMAS Pembantu Cengklik,Kesehatan,KLINIK,clinic,Surakarta,Banjarsari,Nusukan,,,A2,False,,,,,,8.642736285790155,True
+r8209601,r8209601,Puskesmas Setabelan,Kesehatan,,clinic,Surakarta,Banjarsari,Setabelan,,,A2,False,,,,,,17.498347598720468,True
+n4134668843,n4134668843,Nakamura Holistic Therapy,Kesehatan,KLINIK,clinic,Surakarta,Banjarsari,Setabelan,,,A2,False,,,,,,11.764057720244091,True
+w536320225,w536320225,Swd,Kesehatan,,clinic,Surakarta,Jebres,Jebres,,,A2,False,,,,,,9.34272520335618,True
+w670874994,w670874994,Puskesmas Ngoresan,Kesehatan,,clinic,Surakarta,Jebres,Jebres,,,A2,False,,,,,,13.05883047718167,True
+n9784408221,n9784408221,PUSKESMAS Pembantu Kandang Sapi,Kesehatan,KLINIK,clinic,Surakarta,Jebres,Jebres,,,A2,False,,,,,,14.929886137770918,True
+n9784586732,n9784586732,Klinik Pratama Aisyiyah,Kesehatan,KLINIK,clinic,Surakarta,Jebres,Jebres,,,A2,False,,,,,,20.021249727435038,True
+n9823965410,n9823965410,Dr Norma Aesthetic Clinic,Kesehatan,KLINIK,clinic,Surakarta,Jebres,Purwodiningratan,H059,218.33560880084326,A2,True,Jebres 2,EKSISTING,Tegalharjo,Jebres,Solo,5.881244531419165,True
+n9837940810,n9837940810,Bidan Selfi Rawung SKM Jebres,Kesehatan,KLINIK,clinic,Surakarta,Jebres,Jebres,,,A2,False,,,,,,4.930351311376889,True
+n9837927182,n9837927182,Rumah Bersalin Bunda,Kesehatan,RS,hospital,Surakarta,Jebres,Tegalharjo,C00362,227.21879970618826,A2,True,C00362 - Kepatihan Wetan,KANDIDAT,Kepatihan Wetan,Jebres,Surakarta,5.928125861552093,True
+n4123315104,n4123315104,Klinik Tusuk Jarum,Kesehatan,KLINIK,clinic,Surakarta,Jebres,Sudiroprajan,H055,342.4443478781753,A2,True,Pasar Gede 2,EKSISTING,Kepatihan Wetan,Jebres,Solo,7.383132898213138,True
+w535243348,w535243348,Vita Min,Kesehatan,,clinic,Surakarta,Pasar Kliwon,Baluwarti,,,A2,False,,,,,,9.557983544489442,True
+n8165065598,n8165065598,BPN Sukoharjo,Perkantoran,KANTOR,,Sukoharjo,Bendosari,Sidorejo,C00228,201.72302899732756,A2,True,C00228 - Sidorejo,KANDIDAT,Sidorejo,Bendosari,Sukoharjo,18.20755383585613,True
+n9857371424,n9857371424,Unit Layanan Paspor Kantor Imigrasi Surakarta,Perkantoran,KANTOR,,Sukoharjo,Grogol,Madegondo,C00300,266.9240487220261,A2,True,C00300 - Madegondo,KANDIDAT,Madegondo,Grogol,Sukoharjo,14.8501180059087,True
+n11101742406,n11101742406,Kantor Pelayanan Pajak Pratama Sukoharjo,Perkantoran,KANTOR,,Sukoharjo,Sukoharjo,Sukoharjo,,,A2,False,,,,,,23.55083527544859,True
+n11101767505,n11101767505,SAMSAT Sukoharjo,Perkantoran,KANTOR,,Sukoharjo,Sukoharjo,Sukoharjo,,,A2,False,,,,,,20.243231718106244,True
+n5362507121,n5362507121,DPUPR Sukoharjo,Perkantoran,KANTOR,,Sukoharjo,Sukoharjo,Joho,,,A2,False,,,,,,36.53819121930213,True
+n4052305100,n4052305100,PDAM,Perkantoran,KANTOR,,Surakarta,Banjarsari,Gilingan,,,A2,False,,,,,,8.925614604742613,True
+n4739270331,n4739270331,balai desa kelurahan joho,Perkantoran,KANTOR,,Sukoharjo,Sukoharjo,Joho,,,A2,False,,,,,,12.376061805119274,True
+n9838032924,n9838032924,Badan Penerus Pembudayaan Kejuangan Kota Surakarta,Perkantoran,KANTOR,,Surakarta,Pasar Kliwon,Kedung Lumbu,C00340,369.4643279374281,A2,True,C00340 - Kedung Lumbu,KANDIDAT,Kedung Lumbu,Pasar Kliwon,Surakarta,30.675523884588628,True
+n4545198090,n4545198090,Dinas Tenaga Kerja dan Transmigrasi Kabupaten Wonogiri,Perkantoran,KANTOR,,Wonogiri,Wonogiri,Giripurwo,C00005,208.0188901065627,A2,True,C00005 - Giripurwo,KANDIDAT,Giripurwo,Wonogiri,Wonogiri,12.845424263200039,True
+n4529446277,n4529446277,kelurahan sangkrah,Perkantoran,KANTOR,,Surakarta,Pasar Kliwon,Sangkrah,,,A2,False,,,,,,10.471569165467834,True
+n9837684467,n9837684467,BBRSBD Prof Dr Soeharso,Perkantoran,KANTOR,,Surakarta,Jebres,Jebres,,,A2,False,,,,,,6.581299882928551,True
+n9784408203,n9784408203,Pasar Gilingan,Pasar,PASAR,marketplace,Surakarta,Banjarsari,Gilingan,C00388,201.02505826993297,A2,True,C00388 - Gilingan,KANDIDAT,Gilingan,Banjarsari,Surakarta,15.46364621739286,True
+n12842269973,n12842269973,Pasar Triwindu,Pasar,PASAR,marketplace,Surakarta,Banjarsari,Keprabon,,,A2,False,,,,,,20.140121194360876,True
+w427941215,w427941215,Pasar Nguter,Pasar,,marketplace,Sukoharjo,Nguter,Nguter,C00118,91.79017650884606,A2,True,C00118 - Nguter,KANDIDAT,Nguter,Nguter,Sukoharjo,23.114161611063324,True
+w401545314,w401545314,Pasar Ir. Soekarno Sukoharjo,Pasar,,marketplace,Sukoharjo,Sukoharjo,Sukoharjo,,,A2,False,,,,,,46.204186113504534,True
+n9787199278,n9787199278,Pasar Sampangan,Pasar,PASAR,marketplace,Surakarta,Pasar Kliwon,Semanggi,,,A2,False,,,,,,13.106913471598759,True
+n3319006678,n3319006678,Ps. Gemblegan,Pasar,PASAR,marketplace,Surakarta,Serengan,Danukusuman,,,A2,False,,,,,,39.232780189340914,True
+n3472766134,n3472766134,Pasar Cinderamata,Pasar,PASAR,marketplace,Surakarta,Pasar Kliwon,Kauman,C00351,349.5180069380561,A2,True,C00351 - Kedung Lumbu,KANDIDAT,Kedung Lumbu,Pasar Kliwon,Surakarta,4.997293795184587,True
+n9787216126,n9787216126,Pasar Kliwon Surakarta,Pasar,PASAR,marketplace,Surakarta,Pasar Kliwon,Kedung Lumbu,C00340,62.01696695254046,A2,True,C00340 - Kedung Lumbu,KANDIDAT,Kedung Lumbu,Pasar Kliwon,Surakarta,19.050227173027796,True
+n9784408216,n9784408216,SMP Muhammadiyah 07 Surakarta,Pendidikan,SEKOLAH,school,Surakarta,Jebres,Jebres,,,A2,False,,,,,,17.821238657805406,True

@@ -1,0 +1,4 @@
+﻿scenario,stops,covered_demand_points,covered_population_weight,total_population_weight,coverage_pct,uncovered_population_weight,gaps_within_interval_pct,spacing_deviation_m,facilities_served,facilities_total,mean_nearest_distance_m,solver_status,relocation_mean_m,relocation_max_m,facilities_raw_records
+Existing,65,8802,61861,361630,17.11,299769,20.31,14689.63,30.0,179,267.5,Baseline,,,186.0
+A1,65,10336,73058,361630,20.2,288572,48.44,13043.92,32.0,179,265.43,Optimal,80.84,191.48,186.0
+A2,65,12364,79316,361630,21.93,282314,50.0,10324.9,29.0,179,263.17,Optimal,,,186.0

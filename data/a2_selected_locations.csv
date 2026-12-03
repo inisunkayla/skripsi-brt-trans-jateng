@@ -1,0 +1,66 @@
+﻿lokasi_A2_id,nama_lokasi_A2,tipe_lokasi,kelurahan,kecamatan,kabupaten_kota,posisi_A2_m,urutan_A2,halte_existing_terdekat_id,halte_existing_terdekat_nama,jarak_chainage_ke_existing_terdekat_m,status
+H001,MPP Wonogiri,EKSISTING,Giritirto,Wonogiri,Wonogiri,0.0,1,H001,MPP Wonogiri,0.0,Dipertahankan
+C00005,C00005 - Giripurwo,KANDIDAT,Giripurwo,Wonogiri,Wonogiri,400.0000000003844,2,H001,MPP Wonogiri,400.0000000003844,Kandidat baru
+C00008,C00008 - Giripurwo,KANDIDAT,Giripurwo,Wonogiri,Wonogiri,699.9999999994418,3,H001,MPP Wonogiri,699.9999999994418,Kandidat baru
+C00011,C00011 - Giripurwo,KANDIDAT,Giripurwo,Wonogiri,Wonogiri,1000.0000000008766,4,H001,MPP Wonogiri,1000.0000000008766,Kandidat baru
+C00018,C00018 - Wonokarto,KANDIDAT,Wonokarto,Wonogiri,Wonogiri,1699.9999999999236,5,H002,Giriwono 2,733.6585377877518,Kandidat baru
+C00025,C00025 - Giriwono,KANDIDAT,Giriwono,Wonogiri,Wonogiri,2400.0000000001405,6,H002,Giriwono 2,33.6585377875349,Kandidat baru
+C00037,C00037 - Kaliancar,KANDIDAT,Kaliancar,Selogiri,Wonogiri,3599.9999999998063,7,H002,Giriwono 2,1166.3414622121309,Kandidat baru
+C00044,C00044 - Singodutan,KANDIDAT,Singodutan,Selogiri,Wonogiri,4299.999999999752,8,H003,Terminal Giri Adipura Tipe A,787.6365368635925,Kandidat baru
+C00050,C00050 - Singodutan,KANDIDAT,Singodutan,Selogiri,Wonogiri,4899.999999999144,9,H003,Terminal Giri Adipura Tipe A,187.63653686420002,Kandidat baru
+C00067,C00067 - Kaliancar,KANDIDAT,Kaliancar,Selogiri,Wonogiri,6599.9999999992615,10,H004,Taman Selogiri 2,202.17105515299045,Kandidat baru
+C00073,C00073 - Gemantar,KANDIDAT,Gemantar,Selogiri,Wonogiri,7200.000000000384,11,H005,Gemantar 2,313.19350958991345,Kandidat baru
+C00082,C00082 - Nambangan,KANDIDAT,Nambangan,Selogiri,Wonogiri,8100.000000000849,12,H005,Gemantar 2,586.8064904105513,Kandidat baru
+C00090,C00090 - Nambangan,KANDIDAT,Nambangan,Selogiri,Wonogiri,8899.999999999933,13,H006,Nambangan 2,134.8101383887133,Kandidat baru
+C00100,C00100 - Sendangijo,KANDIDAT,Sendangijo,Selogiri,Wonogiri,9900.000000000717,14,H007,Sendang Ijo 2,331.0636059891931,Kandidat baru
+C00109,C00109 - Gupit,KANDIDAT,Gupit,Nguter,Sukoharjo,10800.000000000342,15,H008,Gupit 2,178.5778740916394,Kandidat baru
+C00118,C00118 - Nguter,KANDIDAT,Nguter,Nguter,Sukoharjo,11700.00000000022,16,H009,Pasar Nguter 2,51.48241169423636,Kandidat baru
+C00123,C00123 - Nguter,KANDIDAT,Nguter,Nguter,Sukoharjo,12199.999999999793,17,H009,Pasar Nguter 2,448.5175883053362,Kandidat baru
+C00130,C00130 - Nguter,KANDIDAT,Nguter,Nguter,Sukoharjo,12899.999999999392,18,H010,SMP N 1 Nguter 2,244.77535825465202,Kandidat baru
+C00135,C00135 - Nguter,KANDIDAT,Nguter,Nguter,Sukoharjo,13399.999999999549,19,H011,Kecamatan Nguter 2,92.30994772188205,Kandidat baru
+C00148,C00148 - Kepuh,KANDIDAT,Kepuh,Nguter,Sukoharjo,14699.999999999982,20,H012,Simpang 3 Songgorunggi 2,241.14353771994865,Kandidat baru
+C00159,C00159 - Kepuh,KANDIDAT,Kepuh,Nguter,Sukoharjo,15800.00000000005,21,H013,SPBU Kepuh 2,185.79715825758285,Kandidat baru
+C00163,C00163 - Kepuh,KANDIDAT,Kepuh,Nguter,Sukoharjo,16200.00000000045,22,H014,Pasar Kepuh 2,29.909096315850547,Kandidat baru
+C00173,C00173 - Begajah,KANDIDAT,Begajah,Sukoharjo,Sukoharjo,17199.99999999953,23,H016,Puskesmas Begajah 2,61.70252896625243,Kandidat baru
+C00178,C00178 - Begajah,KANDIDAT,Begajah,Sukoharjo,Sukoharjo,17699.99999999993,24,H017,Sengon 2,27.377594058725663,Kandidat baru
+C00182,C00182 - Joho,KANDIDAT,Joho,Sukoharjo,Sukoharjo,18100.000000000557,25,H018,Terminal Sukoharjo,85.73237075514407,Kandidat baru
+C00188,C00188 - Joho,KANDIDAT,Joho,Sukoharjo,Sukoharjo,18700.00000000015,26,H019,Dukuh 2,117.28696547020809,Kandidat baru
+C00192,C00192 - Joho,KANDIDAT,Joho,Sukoharjo,Sukoharjo,19099.99999999941,27,H020,Masjid Agung Sukoharjo 2,93.72242356180868,Kandidat baru
+C00196,C00196 - Gayam,KANDIDAT,Gayam,Sukoharjo,Sukoharjo,19500.000000000327,28,H020,Masjid Agung Sukoharjo 2,306.2775764391081,Kandidat baru
+H021,Pasar Ir. Soekarno 2,EKSISTING,Gayam,Sukoharjo,Sukoharjo,20124.35950284323,29,H021,Pasar Ir. Soekarno 2,0.0,Dipertahankan
+C00207,C00207 - Gayam,KANDIDAT,Gayam,Sukoharjo,Sukoharjo,20599.99999999931,30,H022,Jombor 2,10.394415275473875,Kandidat baru
+C00212,C00212 - Jombor,KANDIDAT,Jombor,Bendosari,Sukoharjo,21099.999999999305,31,H023,SMK N 1 Sukoharjo 2,173.65672803730558,Kandidat baru
+C00217,C00217 - Jombor,KANDIDAT,Jombor,Bendosari,Sukoharjo,21600.00000000047,32,H024,PEMDA 2,42.722835152584594,Kandidat baru
+C00228,C00228 - Sidorejo,KANDIDAT,Sidorejo,Bendosari,Sukoharjo,22700.00000000036,33,H025,SMA CT Arsa 2,81.08618878236666,Kandidat baru
+C00232,C00232 - Sidorejo,KANDIDAT,Sidorejo,Bendosari,Sukoharjo,23100.000000000415,34,H025,SMA CT Arsa 2,318.9138112176879,Kandidat baru
+C00242,C00242 - Bulakrejo,KANDIDAT,Bulakrejo,Sukoharjo,Sukoharjo,24099.999999999996,35,H026,RS Nirmala Suri 2,297.58711388319716,Kandidat baru
+C00246,C00246 - Bulakrejo,KANDIDAT,Bulakrejo,Sukoharjo,Sukoharjo,24499.99999999999,36,H027,Bulakrejo 2,148.79488459728964,Kandidat baru
+C00259,C00259 - Telukan,KANDIDAT,Telukan,Grogol,Sukoharjo,25800.000000000135,37,H029,Tengklik 2,191.48177312861662,Kandidat baru
+C00269,C00269 - Telukan,KANDIDAT,Telukan,Grogol,Sukoharjo,26800.000000000724,38,H031,Pasar Telukan 2,356.8200712458638,Kandidat baru
+C00273,C00273 - Telukan,KANDIDAT,Telukan,Grogol,Sukoharjo,27199.999999999283,39,H031,Pasar Telukan 2,43.17992875269556,Kandidat baru
+C00282,C00282 - Langenharjo,KANDIDAT,Langenharjo,Grogol,Sukoharjo,28100.000000000116,40,H033,Langenharjo,51.587125172321976,Kandidat baru
+C00286,C00286 - Langenharjo,KANDIDAT,Langenharjo,Grogol,Sukoharjo,28500.000000000182,41,H034,Eses,29.499841304255824,Kandidat baru
+C00296,C00296 - Madegondo,KANDIDAT,Madegondo,Grogol,Sukoharjo,29499.999999999745,42,H036,Bima,75.65311269687663,Kandidat baru
+C00300,C00300 - Madegondo,KANDIDAT,Madegondo,Grogol,Sukoharjo,29900.0000000001,43,H037,Pakuwon Mall,69.54754686063461,Kandidat baru
+C00309,C00309 - Grogol,KANDIDAT,Grogol,Grogol,Sukoharjo,30799.99999999958,44,H039,Puri Gading 2,309.80695738313807,Kandidat baru
+C00313,C00313 - Joyotakan,KANDIDAT,Joyotakan,Serengan,Surakarta,31199.999999999378,45,H039,Puri Gading 2,90.1930426166582,Kandidat baru
+C00316,C00316 - Joyotakan,KANDIDAT,Joyotakan,Serengan,Surakarta,31499.999999999214,46,H040,Joyotakan 2,118.2117191971738,Kandidat baru
+C00319,C00319 - Joyosuran,KANDIDAT,Joyosuran,Pasar Kliwon,Surakarta,31800.000000000837,47,H041,SMA Al Islam 2,1.3747013494794373,Kandidat baru
+C00323,C00323 - Danukusuman,KANDIDAT,Danukusuman,Serengan,Surakarta,32200.00000000072,48,H042,SMK N 3 Surakarta 2,118.74798638412904,Kandidat baru
+C00326,C00326 - Gajahan,KANDIDAT,Gajahan,Pasar Kliwon,Surakarta,32499.9999999999,49,H043,Pasar Gading,6.395952366190613,Kandidat baru
+C00329,C00329 - Pasar Kliwon,KANDIDAT,Pasar Kliwon,Pasar Kliwon,Surakarta,32799.99999999965,50,H044,Perempatan Baturono,33.247889288490114,Kandidat baru
+C00331,C00331 - Pasar Kliwon,KANDIDAT,Pasar Kliwon,Pasar Kliwon,Surakarta,32999.99999999945,51,H045,Masjid Riyadh 2,69.41433768497518,Kandidat baru
+C00334,C00334 - Pasar Kliwon,KANDIDAT,Pasar Kliwon,Pasar Kliwon,Surakarta,33300.00000000083,52,H046,RS Kustati A,23.922555084660416,Kandidat baru
+C00337,C00337 - Pasar Kliwon,KANDIDAT,Pasar Kliwon,Pasar Kliwon,Surakarta,33600.00000000025,53,H047,SPBU Pasar Kliwon 2,69.56899723453535,Kandidat baru
+C00340,C00340 - Kedung Lumbu,KANDIDAT,Kedung Lumbu,Pasar Kliwon,Surakarta,33900.00000000021,54,H048,Pasar Kliwon 2,9.311909705531434,Kandidat baru
+C00346,C00346 - Kedung Lumbu,KANDIDAT,Kedung Lumbu,Pasar Kliwon,Surakarta,34499.99999999987,55,H051,Telkom,152.87202673060528,Kandidat baru
+C00351,C00351 - Kedung Lumbu,KANDIDAT,Kedung Lumbu,Pasar Kliwon,Surakarta,34999.99999999943,56,H053,Kantor Pos,104.63709343852679,Kandidat baru
+H055,Pasar Gede 2,EKSISTING,Kepatihan Wetan,Jebres,Solo,35524.90034811995,57,H055,Pasar Gede 2,0.0,Dipertahankan
+C00359,C00359 - Kepatihan Wetan,KANDIDAT,Kepatihan Wetan,Jebres,Surakarta,35800.00000000012,58,H056,Warung Pelem 2,83.09502157328097,Kandidat baru
+C00362,C00362 - Kepatihan Wetan,KANDIDAT,Kepatihan Wetan,Jebres,Surakarta,36100.00000000056,59,H057,Urip Sumoharjo 2,38.64843721555371,Kandidat baru
+H059,Jebres 2,EKSISTING,Tegalharjo,Jebres,Solo,36432.85664940693,60,H059,Jebres 2,0.0,Dipertahankan
+C00370,C00370 - Tegalharjo,KANDIDAT,Tegalharjo,Jebres,Surakarta,36899.99999999984,61,H060,Ringin Semar 2,66.12826666500769,Kandidat baru
+C00374,C00374 - Gilingan,KANDIDAT,Gilingan,Banjarsari,Surakarta,37300.000000000495,62,H061,Sentra IKM Mebel Srikayu 2,13.644666977510497,Kandidat baru
+C00379,C00379 - Gilingan,KANDIDAT,Gilingan,Banjarsari,Surakarta,37799.99999999997,63,H062,Pasar Ngemplak 2,109.67056311959459,Kandidat baru
+C00384,C00384 - Gilingan,KANDIDAT,Gilingan,Banjarsari,Surakarta,38300.0000000001,64,H064,Simpang Gilingan 2,74.44392048340524,Kandidat baru
+C00388,C00388 - Gilingan,KANDIDAT,Gilingan,Banjarsari,Surakarta,38699.99999999943,65,H065,Terminal Tirtonadi,243.7895149921169,Kandidat baru

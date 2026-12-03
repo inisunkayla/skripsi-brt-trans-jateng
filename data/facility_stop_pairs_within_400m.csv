@@ -1,0 +1,123 @@
+﻿facility_uid,stop_id,distance_m,scenario,facility_name,facility_type,facility_kelurahan,stop_name,stop_kelurahan,stop_type
+w255401747,H002,398.76498101374284,Existing,RSUD dr. Soediran Mangun Sumarso Wonogiri,Kesehatan,Giriwono,Giriwono 2,Giriwono,EKSISTING
+w427941215,H009,152.0082161656494,Existing,Pasar Nguter,Pasar,Nguter,Pasar Nguter 2,Nguter,EKSISTING
+w427936897,H010,54.23933447641103,Existing,SD Negeri Nguter 2,Pendidikan,Nguter,SMP N 1 Nguter 2,Nguter,EKSISTING
+w427936896,H010,153.38821391470896,Existing,SMP Negeri 1 Nguter,Pendidikan,Nguter,SMP N 1 Nguter 2,Nguter,EKSISTING
+w427937270,H010,375.52255149207,Existing,SD Negeri Nguter I,Pendidikan,Nguter,SMP N 1 Nguter 2,Nguter,EKSISTING
+w1110663169,H023,309.76114601663096,Existing,SMK Negeri 1 Sukoharjo,Pendidikan,Jombor,SMK N 1 Sukoharjo 2,Jombor,EKSISTING
+n8165065598,H025,119.0007825275547,Existing,BPN Sukoharjo,Perkantoran,Sidorejo,SMA CT Arsa 2,Jombor,EKSISTING
+n8165065599,H025,308.5669300339015,Existing,Sekolah CT ARSA Sukoharjo,Pendidikan,Sidorejo,SMA CT Arsa 2,Jombor,EKSISTING
+w536464034,H042,397.0941809512115,Existing,SD Muhammadiyah 7 Joyosuran Surakarta,Pendidikan,Joyosuran,SMK N 3 Surakarta 2,Danakusuman,EKSISTING
+n9787199315,H046,314.4489472379979,Existing,SMA Islam Diponegoro,Pendidikan,Pasar Kliwon,RS Kustati A,Pasar Kliwon,EKSISTING
+n9787199316,H046,391.5197514605595,Existing,SD N Gurawan 65 Surakarta,Pendidikan,Semanggi,RS Kustati A,Pasar Kliwon,EKSISTING
+n4707633089,H046,392.59577959196497,Existing,Kustati,Kesehatan,Pasar Kliwon,RS Kustati A,Pasar Kliwon,EKSISTING
+n9787199315,H047,358.2581310332519,Existing,SMA Islam Diponegoro,Pendidikan,Pasar Kliwon,SPBU Pasar Kliwon 2,Pasar Kliwon,EKSISTING
+n9787216126,H048,42.04135026173536,Existing,Pasar Kliwon Surakarta,Pasar,Kedung Lumbu,Pasar Kliwon 2,Kedung Lumbu,EKSISTING
+n9787216122,H048,94.7446434947092,Existing,SD N Pasarkliwon 01,Pendidikan,Kedung Lumbu,Pasar Kliwon 2,Kedung Lumbu,EKSISTING
+n9787216123,H048,177.5722006084075,Existing,SMP Al-Irsyad,Pendidikan,Kedung Lumbu,Pasar Kliwon 2,Kedung Lumbu,EKSISTING
+n9838032924,H048,389.7427935708714,Existing,Badan Penerus Pembudayaan Kejuangan Kota Surakarta,Perkantoran,Kedung Lumbu,Pasar Kliwon 2,Kedung Lumbu,EKSISTING
+n9838032924,H049,328.50045440078355,Existing,Badan Penerus Pembudayaan Kejuangan Kota Surakarta,Perkantoran,Kedung Lumbu,Luwes,Kedung Lumbu,EKSISTING
+n9787216123,H049,387.22843877374856,Existing,SMP Al-Irsyad,Pendidikan,Kedung Lumbu,Luwes,Kedung Lumbu,EKSISTING
+n4140276666,H049,392.61587717282765,Existing,smk 1 surakarta,Pendidikan,Kedung Lumbu,Luwes,Kedung Lumbu,EKSISTING
+n9838032924,H050,334.0887878481575,Existing,Badan Penerus Pembudayaan Kejuangan Kota Surakarta,Perkantoran,Kedung Lumbu,Pertigaan Lodji Wetan,Kedung Lumbu,EKSISTING
+n4140276666,H050,297.182183786825,Existing,smk 1 surakarta,Pendidikan,Kedung Lumbu,Pertigaan Lodji Wetan,Kedung Lumbu,EKSISTING
+n4140276667,H050,345.71936556578754,Existing,smp n 11 surakarta,Pendidikan,Kedung Lumbu,Pertigaan Lodji Wetan,Kedung Lumbu,EKSISTING
+n4123315104,H050,294.09485770549605,Existing,Klinik Tusuk Jarum,Kesehatan,Sudiroprajan,Pertigaan Lodji Wetan,Kedung Lumbu,EKSISTING
+n9787216123,H050,392.8167722211225,Existing,SMP Al-Irsyad,Pendidikan,Kedung Lumbu,Pertigaan Lodji Wetan,Kedung Lumbu,EKSISTING
+w665219167,H052,357.99308194250693,Existing,SMP Muhammadiyah 1 Surakarta,Pendidikan,Kampung Baru,Benteng Vastenburg,Kedung Lumbu,EKSISTING
+n3472766134,H052,396.2288180117431,Existing,Pasar Cinderamata,Pasar,Kauman,Benteng Vastenburg,Kedung Lumbu,EKSISTING
+w665219167,H053,152.2839125715105,Existing,SMP Muhammadiyah 1 Surakarta,Pendidikan,Kampung Baru,Kantor Pos,Kampung Baru,EKSISTING
+w665219167,H054,320.0154478426288,Existing,SMP Muhammadiyah 1 Surakarta,Pendidikan,Kampung Baru,Balai Kota 2,Kampung Baru,EKSISTING
+n4123315104,H055,342.4443478781753,Existing,Klinik Tusuk Jarum,Kesehatan,Sudiroprajan,Pasar Gede 2,Kepatihan Wetan,EKSISTING
+n9837927182,H057,264.31646534256515,Existing,Rumah Bersalin Bunda,Kesehatan,Tegalharjo,Urip Sumoharjo 2,Kepatihan Wetan,EKSISTING
+w580013822,H057,346.67464798752746,Existing,SMKN 8 Surakarta,Pendidikan,Kepatihan Wetan,Urip Sumoharjo 2,Kepatihan Wetan,EKSISTING
+n9837927182,H058,142.38668467158428,Existing,Rumah Bersalin Bunda,Kesehatan,Tegalharjo,Mesen 2,Purwodiningratan,EKSISTING
+n9823965410,H058,387.2331141105699,Existing,Dr Norma Aesthetic Clinic,Kesehatan,Purwodiningratan,Mesen 2,Purwodiningratan,EKSISTING
+n9823965410,H059,218.33560880084326,Existing,Dr Norma Aesthetic Clinic,Kesehatan,Purwodiningratan,Jebres 2,Tegalharjo,EKSISTING
+n9837927182,H059,342.5574372050874,Existing,Rumah Bersalin Bunda,Kesehatan,Tegalharjo,Jebres 2,Tegalharjo,EKSISTING
+w580001830,H061,158.70602384560425,Existing,SDN Bibis Kulon,Pendidikan,Gilingan,Sentra IKM Mebel Srikayu 2,Gilingan,EKSISTING
+n9784408213,H061,270.8612328655708,Existing,SD N Bibis Wetan,Pendidikan,Gilingan,Sentra IKM Mebel Srikayu 2,Gilingan,EKSISTING
+n9784408212,H061,387.28335942507846,Existing,PUSKESMAS Gilingan,Kesehatan,Gilingan,Sentra IKM Mebel Srikayu 2,Gilingan,EKSISTING
+n9784408203,H064,364.47231955905426,Existing,Pasar Gilingan,Pasar,Gilingan,Simpang Gilingan 2,Gilingan,EKSISTING
+n4052305106,H065,370.7262922080042,Existing,SDN Tirtoyoso,Pendidikan,Gilingan,Terminal Tirtonadi,Gilingan,EKSISTING
+n4052305104,H065,393.79917657745,Existing,Posyandu Permata Bunda,Kesehatan,Manahan,Terminal Tirtonadi,Gilingan,EKSISTING
+w255401747,C00024,264.24319688365034,A1,RSUD dr. Soediran Mangun Sumarso Wonogiri,Kesehatan,Giriwono,C00024 - Giriwono,Giriwono,KANDIDAT
+w427941215,C00119,209.1199457443292,A1,Pasar Nguter,Pasar,Nguter,C00119 - Nguter,Nguter,KANDIDAT
+w427936897,C00126,177.8759545238051,A1,SD Negeri Nguter 2,Pendidikan,Nguter,C00126 - Nguter,Nguter,KANDIDAT
+w427937270,C00126,225.02667802764606,A1,SD Negeri Nguter I,Pendidikan,Nguter,C00126 - Nguter,Nguter,KANDIDAT
+w427936896,C00126,233.99836071009187,A1,SMP Negeri 1 Nguter,Pendidikan,Nguter,C00126 - Nguter,Nguter,KANDIDAT
+w1201026208,C00126,353.19961024067646,A1,MI At Taqwa Nguter,Pendidikan,Nguter,C00126 - Nguter,Nguter,KANDIDAT
+w1110663169,C00212,279.57473079562766,A1,SMK Negeri 1 Sukoharjo,Pendidikan,Jombor,C00212 - Jombor,Jombor,KANDIDAT
+n8165065598,H025,119.0007825275547,A1,BPN Sukoharjo,Perkantoran,Sidorejo,SMA CT Arsa 2,Jombor,EKSISTING
+n8165065599,H025,308.5669300339015,A1,Sekolah CT ARSA Sukoharjo,Pendidikan,Sidorejo,SMA CT Arsa 2,Jombor,EKSISTING
+n9857371424,C00300,266.9240487220261,A1,Unit Layanan Paspor Kantor Imigrasi Surakarta,Perkantoran,Madegondo,C00300 - Madegondo,Madegondo,KANDIDAT
+w536464034,C00323,339.4751485343914,A1,SD Muhammadiyah 7 Joyosuran Surakarta,Pendidikan,Joyosuran,C00323 - Danukusuman,Danukusuman,KANDIDAT
+w536464034,C00329,379.37507877533307,A1,SD Muhammadiyah 7 Joyosuran Surakarta,Pendidikan,Joyosuran,C00329 - Pasar Kliwon,Pasar Kliwon,KANDIDAT
+n9787199315,C00334,288.5045108104048,A1,SMA Islam Diponegoro,Pendidikan,Pasar Kliwon,C00334 - Pasar Kliwon,Pasar Kliwon,KANDIDAT
+n9787199316,C00334,365.5753150329664,A1,SD N Gurawan 65 Surakarta,Pendidikan,Semanggi,C00334 - Pasar Kliwon,Pasar Kliwon,KANDIDAT
+n4707633089,C00334,366.6513431643719,A1,Kustati,Kesehatan,Pasar Kliwon,C00334 - Pasar Kliwon,Pasar Kliwon,KANDIDAT
+n9787216126,C00340,62.01696695254046,A1,Pasar Kliwon Surakarta,Pasar,Kedung Lumbu,C00340 - Kedung Lumbu,Kedung Lumbu,KANDIDAT
+n9787216122,C00340,74.46617786126586,A1,SD N Pasarkliwon 01,Pendidikan,Kedung Lumbu,C00340 - Kedung Lumbu,Kedung Lumbu,KANDIDAT
+n9787216123,C00340,157.2937349749642,A1,SMP Al-Irsyad,Pendidikan,Kedung Lumbu,C00340 - Kedung Lumbu,Kedung Lumbu,KANDIDAT
+n9838032924,C00340,369.4643279374281,A1,Badan Penerus Pembudayaan Kejuangan Kota Surakarta,Perkantoran,Kedung Lumbu,C00340 - Kedung Lumbu,Kedung Lumbu,KANDIDAT
+n9838032924,C00342,170.61307970482798,A1,Badan Penerus Pembudayaan Kejuangan Kota Surakarta,Perkantoran,Kedung Lumbu,C00342 - Kedung Lumbu,Kedung Lumbu,KANDIDAT
+n9787216123,C00342,147.2059431763775,A1,SMP Al-Irsyad,Pendidikan,Kedung Lumbu,C00342 - Kedung Lumbu,Kedung Lumbu,KANDIDAT
+n9787216122,C00342,199.7224431267393,A1,SD N Pasarkliwon 01,Pendidikan,Kedung Lumbu,C00342 - Kedung Lumbu,Kedung Lumbu,KANDIDAT
+n9787216126,C00342,262.9744555404561,A1,Pasar Kliwon Surakarta,Pasar,Kedung Lumbu,C00342 - Kedung Lumbu,Kedung Lumbu,KANDIDAT
+n4231199098,C00342,349.7851788368234,A1,SD Dadapsari,Pendidikan,Kedung Lumbu,C00342 - Kedung Lumbu,Kedung Lumbu,KANDIDAT
+n4123315104,C00345,280.91570301395075,A1,Klinik Tusuk Jarum,Kesehatan,Sudiroprajan,C00345 - Kedung Lumbu,Kedung Lumbu,KANDIDAT
+n9838032924,C00345,386.02841520686843,A1,Badan Penerus Pembudayaan Kejuangan Kota Surakarta,Perkantoran,Kedung Lumbu,C00345 - Kedung Lumbu,Kedung Lumbu,KANDIDAT
+n4140276666,C00345,349.1218111455359,A1,smk 1 surakarta,Pendidikan,Kedung Lumbu,C00345 - Kedung Lumbu,Kedung Lumbu,KANDIDAT
+n4140276667,C00345,397.6589929244984,A1,smp n 11 surakarta,Pendidikan,Kedung Lumbu,C00345 - Kedung Lumbu,Kedung Lumbu,KANDIDAT
+w665219167,C00350,292.7781847636069,A1,SMP Muhammadiyah 1 Surakarta,Pendidikan,Kampung Baru,C00350 - Kedung Lumbu,Kedung Lumbu,KANDIDAT
+n9838032924,C00350,349.2975939588241,A1,Badan Penerus Pembudayaan Kejuangan Kota Surakarta,Perkantoran,Kedung Lumbu,C00350 - Kedung Lumbu,Kedung Lumbu,KANDIDAT
+n3472766134,C00350,331.013920832843,A1,Pasar Cinderamata,Pasar,Kauman,C00350 - Kedung Lumbu,Kedung Lumbu,KANDIDAT
+w665219167,C00352,147.76062107277608,A1,SMP Muhammadiyah 1 Surakarta,Pendidikan,Kampung Baru,C00352 - Kedung Lumbu,Kedung Lumbu,KANDIDAT
+n9837927182,C00362,227.21879970618826,A1,Rumah Bersalin Bunda,Kesehatan,Tegalharjo,C00362 - Kepatihan Wetan,Kepatihan Wetan,KANDIDAT
+w580013822,C00362,309.5769823511505,A1,SMKN 8 Surakarta,Pendidikan,Kepatihan Wetan,C00362 - Kepatihan Wetan,Kepatihan Wetan,KANDIDAT
+n9837927182,C00364,192.4077451397497,A1,Rumah Bersalin Bunda,Kesehatan,Tegalharjo,C00364 - Purwodiningratan,Purwodiningratan,KANDIDAT
+n9823965410,C00364,333.27530125641397,A1,Dr Norma Aesthetic Clinic,Kesehatan,Purwodiningratan,C00364 - Purwodiningratan,Purwodiningratan,KANDIDAT
+n9823965410,C00367,336.5543774315198,A1,Dr Norma Aesthetic Clinic,Kesehatan,Purwodiningratan,C00367 - Jebres,Jebres,KANDIDAT
+n9821467979,C00370,301.6616064108895,A1,SMP - SMA Warga Surakarta,Pendidikan,Tegalharjo,C00370 - Tegalharjo,Tegalharjo,KANDIDAT
+w580001830,C00373,239.04493344096758,A1,SDN Bibis Kulon,Pendidikan,Gilingan,C00373 - Tegalharjo,Tegalharjo,KANDIDAT
+n9784408213,C00373,262.5378307240464,A1,SD N Bibis Wetan,Pendidikan,Gilingan,C00373 - Tegalharjo,Tegalharjo,KANDIDAT
+n9784408212,C00373,299.70092259270064,A1,PUSKESMAS Gilingan,Kesehatan,Gilingan,C00373 - Tegalharjo,Tegalharjo,KANDIDAT
+w580001830,C00377,322.6866117485127,A1,SDN Bibis Kulon,Pendidikan,Gilingan,C00377 - Gilingan,Gilingan,KANDIDAT
+n9784408203,C00385,367.6988471530912,A1,Pasar Gilingan,Pasar,Gilingan,C00385 - Gilingan,Gilingan,KANDIDAT
+n9784408203,C00389,297.736144639574,A1,Pasar Gilingan,Pasar,Gilingan,C00389 - Gilingan,Gilingan,KANDIDAT
+n4545198090,C00005,208.0188901065627,A2,Dinas Tenaga Kerja dan Transmigrasi Kabupaten Wonogiri,Perkantoran,Giripurwo,C00005 - Giripurwo,Giripurwo,KANDIDAT
+n4545198090,C00008,346.912804694951,A2,Dinas Tenaga Kerja dan Transmigrasi Kabupaten Wonogiri,Perkantoran,Giripurwo,C00008 - Giripurwo,Giripurwo,KANDIDAT
+w255401747,C00025,367.48684868359976,A2,RSUD dr. Soediran Mangun Sumarso Wonogiri,Kesehatan,Giriwono,C00025 - Giriwono,Giriwono,KANDIDAT
+w427941215,C00118,91.79017650884606,A2,Pasar Nguter,Pasar,Nguter,C00118 - Nguter,Nguter,KANDIDAT
+w427937270,C00123,175.5194659509114,A2,SD Negeri Nguter I,Pendidikan,Nguter,C00123 - Nguter,Nguter,KANDIDAT
+w1201026208,C00123,381.2876631804177,A2,MI At Taqwa Nguter,Pendidikan,Nguter,C00123 - Nguter,Nguter,KANDIDAT
+w427936897,C00130,298.3853307290361,A2,SD Negeri Nguter 2,Pendidikan,Nguter,C00130 - Nguter,Nguter,KANDIDAT
+w427936896,C00130,397.5342101673341,A2,SMP Negeri 1 Nguter,Pendidikan,Nguter,C00130 - Nguter,Nguter,KANDIDAT
+w1110663169,C00212,279.57473079562766,A2,SMK Negeri 1 Sukoharjo,Pendidikan,Jombor,C00212 - Jombor,Jombor,KANDIDAT
+n8165065598,C00228,201.72302899732756,A2,BPN Sukoharjo,Perkantoran,Sidorejo,C00228 - Sidorejo,Sidorejo,KANDIDAT
+n8165065599,C00228,315.3975596473756,A2,Sekolah CT ARSA Sukoharjo,Pendidikan,Sidorejo,C00228 - Sidorejo,Sidorejo,KANDIDAT
+n8165065598,C00232,321.76491704059293,A2,BPN Sukoharjo,Perkantoran,Sidorejo,C00232 - Sidorejo,Sidorejo,KANDIDAT
+n9857371424,C00300,266.9240487220261,A2,Unit Layanan Paspor Kantor Imigrasi Surakarta,Perkantoran,Madegondo,C00300 - Madegondo,Madegondo,KANDIDAT
+w536464034,C00323,339.4751485343914,A2,SD Muhammadiyah 7 Joyosuran Surakarta,Pendidikan,Joyosuran,C00323 - Danukusuman,Danukusuman,KANDIDAT
+w536464034,C00329,379.37507877533307,A2,SD Muhammadiyah 7 Joyosuran Surakarta,Pendidikan,Joyosuran,C00329 - Pasar Kliwon,Pasar Kliwon,KANDIDAT
+n9787199315,C00334,288.5045108104048,A2,SMA Islam Diponegoro,Pendidikan,Pasar Kliwon,C00334 - Pasar Kliwon,Pasar Kliwon,KANDIDAT
+n9787199316,C00334,365.5753150329664,A2,SD N Gurawan 65 Surakarta,Pendidikan,Semanggi,C00334 - Pasar Kliwon,Pasar Kliwon,KANDIDAT
+n4707633089,C00334,366.6513431643719,A2,Kustati,Kesehatan,Pasar Kliwon,C00334 - Pasar Kliwon,Pasar Kliwon,KANDIDAT
+n9787216126,C00340,62.01696695254046,A2,Pasar Kliwon Surakarta,Pasar,Kedung Lumbu,C00340 - Kedung Lumbu,Kedung Lumbu,KANDIDAT
+n9787216122,C00340,74.46617786126586,A2,SD N Pasarkliwon 01,Pendidikan,Kedung Lumbu,C00340 - Kedung Lumbu,Kedung Lumbu,KANDIDAT
+n9787216123,C00340,157.2937349749642,A2,SMP Al-Irsyad,Pendidikan,Kedung Lumbu,C00340 - Kedung Lumbu,Kedung Lumbu,KANDIDAT
+n9838032924,C00340,369.4643279374281,A2,Badan Penerus Pembudayaan Kejuangan Kota Surakarta,Perkantoran,Kedung Lumbu,C00340 - Kedung Lumbu,Kedung Lumbu,KANDIDAT
+n4123315104,C00346,364.1534702421615,A2,Klinik Tusuk Jarum,Kesehatan,Sudiroprajan,C00346 - Kedung Lumbu,Kedung Lumbu,KANDIDAT
+w665219167,C00351,207.7371289301243,A2,SMP Muhammadiyah 1 Surakarta,Pendidikan,Kampung Baru,C00351 - Kedung Lumbu,Kedung Lumbu,KANDIDAT
+n9838032924,C00351,387.0435456525828,A2,Badan Penerus Pembudayaan Kejuangan Kota Surakarta,Perkantoran,Kedung Lumbu,C00351 - Kedung Lumbu,Kedung Lumbu,KANDIDAT
+n3472766134,C00351,349.5180069380561,A2,Pasar Cinderamata,Pasar,Kauman,C00351 - Kedung Lumbu,Kedung Lumbu,KANDIDAT
+n4123315104,H055,342.4443478781753,A2,Klinik Tusuk Jarum,Kesehatan,Sudiroprajan,Pasar Gede 2,Kepatihan Wetan,EKSISTING
+n9837927182,C00362,227.21879970618826,A2,Rumah Bersalin Bunda,Kesehatan,Tegalharjo,C00362 - Kepatihan Wetan,Kepatihan Wetan,KANDIDAT
+w580013822,C00362,309.5769823511505,A2,SMKN 8 Surakarta,Pendidikan,Kepatihan Wetan,C00362 - Kepatihan Wetan,Kepatihan Wetan,KANDIDAT
+n9823965410,H059,218.33560880084326,A2,Dr Norma Aesthetic Clinic,Kesehatan,Purwodiningratan,Jebres 2,Tegalharjo,EKSISTING
+n9837927182,H059,342.5574372050874,A2,Rumah Bersalin Bunda,Kesehatan,Tegalharjo,Jebres 2,Tegalharjo,EKSISTING
+n9821467979,C00370,301.6616064108895,A2,SMP - SMA Warga Surakarta,Pendidikan,Tegalharjo,C00370 - Tegalharjo,Tegalharjo,KANDIDAT
+w580001830,C00374,139.71470261977532,A2,SDN Bibis Kulon,Pendidikan,Gilingan,C00374 - Gilingan,Gilingan,KANDIDAT
+n9784408213,C00374,258.54135272332053,A2,SD N Bibis Wetan,Pendidikan,Gilingan,C00374 - Gilingan,Gilingan,KANDIDAT
+n9784408203,C00384,295.05579558310575,A2,Pasar Gilingan,Pasar,Gilingan,C00384 - Gilingan,Gilingan,KANDIDAT
+n9784408203,C00388,201.02505826993297,A2,Pasar Gilingan,Pasar,Gilingan,C00388 - Gilingan,Gilingan,KANDIDAT
